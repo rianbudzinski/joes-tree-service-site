@@ -33,10 +33,16 @@ function servicesNavClass(pathname: string) {
 export function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
     setOpen(false);
+    setServicesOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    if (!open) setServicesOpen(false);
+  }, [open]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -130,24 +136,47 @@ export function SiteHeader() {
                 {n.label}
               </Link>
             ))}
-            <div className="py-3 border-b border-forest">
-              <Link
-                href="/services"
-                onClick={() => setOpen(false)}
-                className="block py-2 text-cream/90 hover:text-gold text-sm uppercase tracking-wider font-semibold"
+            <div className="border-b border-forest">
+              <button
+                type="button"
+                className="flex w-full items-center justify-between py-3 text-cream/90 hover:text-gold text-sm uppercase tracking-wider"
+                onClick={() => setServicesOpen((v) => !v)}
+                aria-expanded={servicesOpen}
+                aria-controls="mobile-services-submenu"
               >
-                All Services
-              </Link>
-              {SERVICE_LINKS.map((s) => (
-                <Link
-                  key={s.slug}
-                  href={`/services/${s.slug}`}
-                  onClick={() => setOpen(false)}
-                  className="block py-1.5 text-cream/80 text-sm"
-                >
-                  {s.name}
-                </Link>
-              ))}
+                Services
+                <ChevronDown
+                  className={`size-4 shrink-0 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""}`}
+                  aria-hidden
+                />
+              </button>
+              {servicesOpen && (
+                <div id="mobile-services-submenu" className="pb-3 pl-1">
+                  <Link
+                    href="/services"
+                    onClick={() => {
+                      setOpen(false);
+                      setServicesOpen(false);
+                    }}
+                    className="block py-2 text-cream/90 hover:text-gold text-sm uppercase tracking-wider font-semibold"
+                  >
+                    All Services
+                  </Link>
+                  {SERVICE_LINKS.map((s) => (
+                    <Link
+                      key={s.slug}
+                      href={`/services/${s.slug}`}
+                      onClick={() => {
+                        setOpen(false);
+                        setServicesOpen(false);
+                      }}
+                      className="block py-1.5 text-cream/80 text-sm hover:text-gold"
+                    >
+                      {s.name}
+                    </Link>
+                  ))}
+                </div>
+              )}
             </div>
             <Link
               href="/gallery"
