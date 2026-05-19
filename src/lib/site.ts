@@ -1,3 +1,6 @@
+/** Public path to the full logo (Open Graph / social share image) */
+export const SITE_LOGO_PATH = "/Images/three_angels_tree_logo.png";
+
 export const SITE = {
   name: "3 Angels Lawn & Tree Care",
   shortName: "3 Angels",

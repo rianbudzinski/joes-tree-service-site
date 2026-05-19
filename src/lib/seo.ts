@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { ImageSource } from "@/lib/images";
 import { imageSrc } from "@/lib/images";
-import { SITE } from "@/lib/site";
+import { SITE, SITE_LOGO_PATH } from "@/lib/site";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "";
 
@@ -29,7 +29,7 @@ function ogImageUrl(image?: ImageSource): string | undefined {
 
 export function buildMetadata(seo: PageSeo): Metadata {
   const canonical = seo.canonical ?? "/";
-  const ogImage = ogImageUrl(seo.ogImage);
+  const ogImage = ogImageUrl(SITE_LOGO_PATH);
 
   return {
     title: seo.title,
@@ -56,12 +56,23 @@ export const rootMetadata: Metadata = {
   },
   description: `Family-owned tree removal, land clearing, and storm cleanup in Avon Park, Sebring and Central Florida. Licensed & insured. Call ${SITE.phone}.`,
   metadataBase: siteUrl ? new URL(siteUrl) : undefined,
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    apple: SITE_LOGO_PATH,
+  },
   openGraph: {
     siteName: SITE.name,
     type: "website",
+    images: [
+      {
+        url: SITE_LOGO_PATH,
+        alt: SITE.name,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: [SITE_LOGO_PATH],
   },
 };
 

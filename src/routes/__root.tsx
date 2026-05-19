@@ -8,7 +8,7 @@ import {
 } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
-import { SITE } from "@/lib/site";
+import { SITE, SITE_LOGO_PATH } from "@/lib/site";
 
 import appCss from "../styles.css?url";
 
@@ -42,8 +42,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: SITE.name },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: SITE_LOGO_PATH },
+      { name: "twitter:image", content: SITE_LOGO_PATH },
     ],
-    links: [{ rel: "stylesheet", href: appCss }],
+    links: [
+      { rel: "stylesheet", href: appCss },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+    ],
     scripts: [
       {
         type: "application/ld+json",
