@@ -107,8 +107,12 @@ export function SiteHeader() {
         </div>
 
         <div className="lg:hidden grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3 min-h-[4.5rem]">
-          <Link href="/" className="min-w-0 max-w-full" aria-label={`${SITE.name} home`}>
-            <SiteLogo variant="header" className="max-w-full" />
+          <Link
+            href="/"
+            className="min-w-0 justify-self-start flex justify-start items-center"
+            aria-label={`${SITE.name} home`}
+          >
+            <SiteLogo variant="header" />
           </Link>
           <button
             type="button"
