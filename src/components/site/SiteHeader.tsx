@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Menu, Phone, X, ChevronDown } from "lucide-react";
 import { SiteLogo } from "@/components/site/SiteLogo";
 import { SITE, SERVICE_LINKS } from "@/lib/site";
@@ -23,27 +23,20 @@ function navLinkClass(pathname: string, href: string, exact?: boolean) {
     : "text-cream/85 hover:text-gold text-sm font-medium uppercase tracking-wider whitespace-nowrap";
 }
 
+function servicesNavClass(pathname: string) {
+  const active = pathname === "/services" || pathname.startsWith("/services/");
+  return active
+    ? "text-gold border-b-2 border-gold pb-0.5 text-sm font-medium uppercase tracking-wider whitespace-nowrap flex items-center gap-1"
+    : "text-cream/85 hover:text-gold text-sm font-medium uppercase tracking-wider whitespace-nowrap flex items-center gap-1";
+}
+
 export function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
-  const servicesRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    setServicesOpen(false);
     setOpen(false);
   }, [pathname]);
-
-  useEffect(() => {
-    if (!servicesOpen) return;
-    function onPointerDown(e: PointerEvent) {
-      if (servicesRef.current && !servicesRef.current.contains(e.target as Node)) {
-        setServicesOpen(false);
-      }
-    }
-    document.addEventListener("pointerdown", onPointerDown);
-    return () => document.removeEventListener("pointerdown", onPointerDown);
-  }, [servicesOpen]);
 
   return (
     <header className="sticky top-0 z-50 bg-forest-ink/95 backdrop-blur border-b border-forest/40">
@@ -59,34 +52,31 @@ export function SiteHeader() {
                 {n.label}
               </Link>
             ))}
-            <div ref={servicesRef} className="relative">
-              <button
-                type="button"
-                aria-expanded={servicesOpen}
-                aria-haspopup="true"
-                onClick={() => setServicesOpen((v) => !v)}
-                className="text-cream/85 hover:text-gold text-sm font-medium uppercase tracking-wider flex items-center gap-1 whitespace-nowrap"
-              >
+
+            <div className="relative group">
+              <Link href="/services" className={servicesNavClass(pathname)}>
                 Services
-                <ChevronDown className={`size-3.5 transition-transform ${servicesOpen ? "rotate-180" : ""}`} />
-              </button>
-              {servicesOpen && (
-                <div className="absolute left-1/2 -translate-x-1/2 top-full z-[70] w-64 pt-1">
-                  <div className="bg-forest-deep border border-forest rounded-sm shadow-elegant py-2 max-h-[70vh] overflow-y-auto">
-                    {SERVICE_LINKS.map((s) => (
-                      <Link
-                        key={s.slug}
-                        href={`/services/${s.slug}`}
-                        className="block px-4 py-2 text-sm text-cream/85 hover:bg-forest hover:text-gold"
-                        onClick={() => setServicesOpen(false)}
-                      >
-                        {s.name}
-                      </Link>
-                    ))}
-                  </div>
+                <ChevronDown className="size-3.5 transition-transform duration-200 group-hover:rotate-180" />
+              </Link>
+              <div
+                className="absolute left-1/2 -translate-x-1/2 top-full z-[70] w-64 pt-2 hidden group-hover:block"
+                role="menu"
+              >
+                <div className="bg-forest-deep border border-forest rounded-sm shadow-elegant py-2 max-h-[70vh] overflow-y-auto">
+                  {SERVICE_LINKS.map((s) => (
+                    <Link
+                      key={s.slug}
+                      href={`/services/${s.slug}`}
+                      role="menuitem"
+                      className="block px-4 py-2 text-sm text-cream/85 hover:bg-forest hover:text-gold"
+                    >
+                      {s.name}
+                    </Link>
+                  ))}
                 </div>
-              )}
+              </div>
             </div>
+
             {NAV.slice(1).map((n) => (
               <Link key={n.href} href={n.href} className={navLinkClass(pathname, n.href, n.exact)}>
                 {n.label}
@@ -132,7 +122,13 @@ export function SiteHeader() {
               </Link>
             ))}
             <div className="py-3 border-b border-forest">
-              <div className="text-gold text-xs uppercase tracking-widest mb-2">Services</div>
+              <Link
+                href="/services"
+                onClick={() => setOpen(false)}
+                className="block py-2 text-cream/90 hover:text-gold text-sm uppercase tracking-wider font-semibold"
+              >
+                All Services
+              </Link>
               {SERVICE_LINKS.map((s) => (
                 <Link
                   key={s.slug}

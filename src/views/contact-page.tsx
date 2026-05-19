@@ -21,7 +21,7 @@ export function ContactPage() {
       <TrustBar />
 
       <section className="py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.2fr_1fr] gap-12">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.2fr_1fr] gap-12 items-start">
           <div>
             <div className="text-gold uppercase text-xs tracking-widest mb-2">Contact info</div>
             <h2 className="font-display text-4xl text-forest-deep mb-6">We're here to help</h2>
@@ -52,7 +52,9 @@ export function ContactPage() {
               </a>
             </div>
           </div>
-          <QuoteForm />
+          <div className="w-full self-start lg:sticky lg:top-28">
+            <QuoteForm />
+          </div>
         </div>
       </section>
     </>

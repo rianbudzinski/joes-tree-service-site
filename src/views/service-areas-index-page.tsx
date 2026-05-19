@@ -21,21 +21,21 @@ export function ServiceAreasIndexPage() {
       <TrustBar />
 
       <section className="py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <div className="text-gold uppercase text-xs tracking-widest mb-2">Local coverage</div>
           <h2 className="font-display text-4xl text-forest-deep mb-3">Cities & counties we serve</h2>
-          <p className="text-muted-foreground max-w-2xl mb-10">
+          <p className="text-muted-foreground max-w-2xl mx-auto mb-10">
             Click any area below for local tree service info, FAQs, and a free estimate request.
           </p>
 
           <img
             src={staticSrc(bodyImg)}
             alt="Land clearing project in Central Florida"
-            className="mb-10 w-full max-w-3xl rounded-sm shadow-elegant aspect-[16/10] object-cover"
+            className="mb-10 mx-auto w-full max-w-3xl rounded-sm shadow-elegant aspect-[16/10] object-cover"
             loading="lazy"
           />
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 text-left">
             {AREA_LINKS.map((a) => {
               const area = AREAS[a.slug];
               return (

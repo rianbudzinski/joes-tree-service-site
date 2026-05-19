@@ -22,7 +22,7 @@ export function AreaPage({ area, heroSrc, bodySrc }: { area: AreaData; heroSrc: 
       <TrustBar />
 
       <section className="py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_400px] gap-12">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_400px] gap-12 items-start">
           <article className="space-y-8">
             <div>
               <div className="text-gold uppercase text-xs tracking-widest mb-3 flex items-center gap-2">

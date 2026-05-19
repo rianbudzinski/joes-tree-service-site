@@ -15,7 +15,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
 
   if (sent) {
     return (
-      <div className="bg-card border border-border rounded-sm p-8 text-center shadow-elegant">
+      <div className="bg-card border border-border rounded-sm p-8 text-center shadow-elegant h-fit w-full">
         <div className="font-display text-2xl text-forest-deep mb-2">Thank you!</div>
         <p className="text-muted-foreground mb-5">
           We received your request and will be in touch shortly. For urgent or emergency tree
@@ -31,7 +31,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
   return (
     <form
       onSubmit={onSubmit}
-      className={`bg-card border border-border rounded-sm p-6 sm:p-8 shadow-elegant ${compact ? "" : ""}`}
+      className="bg-card border border-border rounded-sm p-6 sm:p-8 shadow-elegant h-fit w-full"
     >
       <div className="mb-6">
         <div className="text-gold uppercase text-xs tracking-widest mb-2">Free Estimate</div>

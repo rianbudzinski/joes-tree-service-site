@@ -67,6 +67,7 @@ export const AREA_LINKS: { slug: AreaSlug; name: string }[] = [
 export const FOOTER_MAIN_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/services", label: "Services" },
   { href: "/service-areas", label: "Service Areas" },
   { href: "/gallery", label: "Gallery" },
   { href: "/contact", label: "Contact" },
