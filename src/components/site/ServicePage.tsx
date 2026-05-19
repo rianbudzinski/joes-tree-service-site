@@ -1,15 +1,15 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { Check, Phone, ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
-import { CtaBand } from "@/components/site/CtaBand";
 import { TrustBar } from "@/components/site/TrustBar";
 import { QuoteForm } from "@/components/site/QuoteForm";
 import { Faq } from "@/components/site/Faq";
-import { SERVICES } from "@/lib/services-data";
 import { AREA_LINKS, SERVICE_LINKS, SITE } from "@/lib/site";
 import type { ServiceData } from "@/lib/services-data";
 
-export function ServicePage({ service }: { service: ServiceData }) {
+export type ServicePageData = Omit<ServiceData, "hero" | "body"> & { hero: string; body: string };
+
+export function ServicePage({ service }: { service: ServicePageData }) {
   const others = SERVICE_LINKS.filter((s) => s.slug !== service.slug).slice(0, 5);
 
   return (
@@ -33,6 +33,13 @@ export function ServicePage({ service }: { service: ServiceData }) {
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">{service.intro}</p>
             </div>
+
+            <img
+              src={service.body}
+              alt={`${service.shortName} project — 3 Angels Lawn & Tree Care`}
+              className="w-full rounded-sm shadow-elegant aspect-[16/10] object-cover"
+              loading="lazy"
+            />
 
             <div className="bg-cream border border-border rounded-sm p-6 sm:p-8">
               <h3 className="font-display text-xl text-forest-deep mb-4">What we handle</h3>
@@ -86,8 +93,7 @@ export function ServicePage({ service }: { service: ServiceData }) {
             {AREA_LINKS.map((a) => (
               <Link
                 key={a.slug}
-                to="/service-areas/$slug"
-                params={{ slug: a.slug }}
+                href={`/service-areas/${a.slug}`}
                 className="px-4 py-2 bg-card border border-border hover:border-gold hover:text-forest-deep text-sm rounded-sm transition-colors"
               >
                 {a.name}
@@ -105,8 +111,7 @@ export function ServicePage({ service }: { service: ServiceData }) {
             {others.map((o) => (
               <Link
                 key={o.slug}
-                to="/services/$slug"
-                params={{ slug: o.slug }}
+                href={`/services/${o.slug}`}
                 className="group bg-card border border-border hover:border-gold p-5 rounded-sm transition-colors"
               >
                 <div className="font-display text-forest-deep group-hover:text-gold">{o.name}</div>
@@ -119,7 +124,6 @@ export function ServicePage({ service }: { service: ServiceData }) {
         </div>
       </section>
 
-      <CtaBand />
     </>
   );
 }

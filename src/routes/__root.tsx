@@ -52,7 +52,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "LocalBusiness",
           name: SITE.name,
           telephone: SITE.phone,
-          email: SITE.email,
           address: {
             "@type": "PostalAddress",
             addressLocality: "Avon Park",

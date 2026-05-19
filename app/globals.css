@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+@source "../src/**/*.{ts,tsx}";
+@source "./**/*.{ts,tsx}";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-forest: var(--forest);
+  --color-forest-deep: var(--forest-deep);
+  --color-forest-ink: var(--forest-ink);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-cream: var(--cream);
+
+  --shadow-elegant: 0 18px 40px -20px color-mix(in oklab, var(--forest-deep) 60%, transparent);
+  --shadow-gold: 0 14px 32px -16px color-mix(in oklab, var(--gold) 50%, transparent);
+}
+
+:root {
+  --radius: 0.25rem;
+
+  --forest-ink: oklch(0.18 0.04 150);
+  --forest-deep: oklch(0.24 0.05 150);
+  --forest: oklch(0.32 0.06 150);
+  --gold: oklch(0.72 0.13 80);
+  --gold-soft: oklch(0.82 0.09 85);
+  --cream: oklch(0.97 0.015 80);
+
+  --background: oklch(0.98 0.008 80);
+  --foreground: var(--forest-ink);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--forest-ink);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--forest-ink);
+  --primary: var(--forest-deep);
+  --primary-foreground: var(--cream);
+  --secondary: var(--gold);
+  --secondary-foreground: var(--forest-ink);
+  --muted: oklch(0.94 0.012 80);
+  --muted-foreground: oklch(0.45 0.02 150);
+  --accent: var(--gold);
+  --accent-foreground: var(--forest-ink);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.88 0.015 80);
+  --input: oklch(0.92 0.012 80);
+  --ring: var(--gold);
+}
+
+.dark {
+  --background: var(--forest-ink);
+  --foreground: var(--cream);
+  --card: var(--forest-deep);
+  --card-foreground: var(--cream);
+  --popover: var(--forest-deep);
+  --popover-foreground: var(--cream);
+  --primary: var(--gold);
+  --primary-foreground: var(--forest-ink);
+  --secondary: var(--forest);
+  --secondary-foreground: var(--cream);
+  --muted: var(--forest);
+  --muted-foreground: oklch(0.75 0.02 80);
+  --border: oklch(0.35 0.04 150);
+  --input: oklch(0.35 0.04 150);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .hero-overlay {
+    background: linear-gradient(
+      to right,
+      color-mix(in oklab, var(--forest-ink) 88%, transparent) 0%,
+      color-mix(in oklab, var(--forest-ink) 70%, transparent) 45%,
+      color-mix(in oklab, var(--forest-ink) 30%, transparent) 100%
+    );
+  }
+  .hero-overlay-soft {
+    background: linear-gradient(
+      to top,
+      color-mix(in oklab, var(--forest-ink) 85%, transparent) 0%,
+      color-mix(in oklab, var(--forest-ink) 40%, transparent) 60%,
+      color-mix(in oklab, var(--forest-ink) 20%, transparent) 100%
+    );
+  }
+  .bg-forest-band {
+    background:
+      radial-gradient(ellipse at top left, color-mix(in oklab, var(--gold) 8%, transparent), transparent 60%),
+      var(--forest-deep);
+  }
+}

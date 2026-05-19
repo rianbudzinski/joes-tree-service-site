@@ -1,10 +1,12 @@
 import { Phone } from "lucide-react";
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
+import type { ImageSource } from "@/lib/images";
+import { imageSrc } from "@/lib/images";
 import { SITE } from "@/lib/site";
 import type { ReactNode } from "react";
 
 interface PageHeroProps {
-  image: string;
+  image: ImageSource;
   eyebrow?: string;
   title: ReactNode;
   subtitle?: ReactNode;
@@ -27,7 +29,7 @@ export function PageHero({
       className={`relative ${size === "xl" ? "min-h-[88vh]" : "min-h-[60vh]"} flex items-center`}
     >
       <img
-        src={image}
+        src={imageSrc(image)}
         alt=""
         className="absolute inset-0 size-full object-cover"
         loading="eager"
@@ -72,7 +74,7 @@ export function PageHero({
               </a>
             )}
             <Link
-              to="/contact"
+              href="/contact"
               className="inline-flex items-center px-6 py-4 rounded-sm border-2 border-cream/80 text-cream hover:bg-cream hover:text-forest-ink font-semibold uppercase tracking-wider text-sm transition-colors"
             >
               Request Free Estimate

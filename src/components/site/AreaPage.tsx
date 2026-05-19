@@ -1,22 +1,20 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { Check, MapPin, Phone } from "lucide-react";
-import heroImg from "@/assets/hero-service-areas.jpg";
 import { PageHero } from "@/components/site/PageHero";
-import { CtaBand } from "@/components/site/CtaBand";
 import { TrustBar } from "@/components/site/TrustBar";
 import { QuoteForm } from "@/components/site/QuoteForm";
 import { Faq } from "@/components/site/Faq";
 import { SERVICE_LINKS, AREA_LINKS, SITE } from "@/lib/site";
 import type { AreaData } from "@/lib/areas-data";
 
-export function AreaPage({ area }: { area: AreaData }) {
+export function AreaPage({ area, heroSrc, bodySrc }: { area: AreaData; heroSrc: string; bodySrc: string }) {
   const others = AREA_LINKS.filter((a) => a.slug !== area.slug);
 
   return (
     <>
       <PageHero
         eyebrow="Service Area"
-        image={heroImg}
+        image={heroSrc}
         title={<>Tree Service in <span className="text-gold">{area.shortName}</span></>}
         subtitle={area.tagline}
         bullets={["Local crew", "Free estimates", "Fast response"]}
@@ -36,6 +34,13 @@ export function AreaPage({ area }: { area: AreaData }) {
               <p className="text-lg text-muted-foreground leading-relaxed">{area.intro}</p>
             </div>
 
+            <img
+              src={bodySrc}
+              alt={`Tree and land clearing work in ${area.shortName}, FL`}
+              className="w-full rounded-sm shadow-elegant aspect-[16/10] object-cover"
+              loading="lazy"
+            />
+
             {area.paragraphs.map((p, i) => (
               <p key={i} className="text-muted-foreground leading-relaxed">{p}</p>
             ))}
@@ -48,8 +53,7 @@ export function AreaPage({ area }: { area: AreaData }) {
                 {SERVICE_LINKS.map((s) => (
                   <Link
                     key={s.slug}
-                    to="/services/$slug"
-                    params={{ slug: s.slug }}
+                    href={`/services/${s.slug}`}
                     className="flex items-center gap-2 text-sm group hover:text-forest-deep"
                   >
                     <Check className="size-4 text-gold shrink-0" />
@@ -88,8 +92,7 @@ export function AreaPage({ area }: { area: AreaData }) {
             {others.map((a) => (
               <Link
                 key={a.slug}
-                to="/service-areas/$slug"
-                params={{ slug: a.slug }}
+                href={`/service-areas/${a.slug}`}
                 className="px-4 py-2 bg-card border border-border hover:border-gold hover:text-forest-deep text-sm rounded-sm transition-colors"
               >
                 {a.name}
@@ -99,7 +102,6 @@ export function AreaPage({ area }: { area: AreaData }) {
         </div>
       </section>
 
-      <CtaBand />
     </>
   );
 }

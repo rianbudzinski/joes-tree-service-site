@@ -1,6 +1,9 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { AreaPage } from "@/components/site/AreaPage";
 import { AREAS } from "@/lib/areas-data";
+import heroImg from "@/assets/hero-service-areas.jpg";
+import bodyImg from "@/assets/hero-land-clearing.jpg";
+import { imageSrc } from "@/lib/images";
 import type { AreaSlug } from "@/lib/site";
 
 export const Route = createFileRoute("/service-areas/$slug")({
@@ -29,5 +32,5 @@ export const Route = createFileRoute("/service-areas/$slug")({
 
 function AreaRoute() {
   const { area } = Route.useLoaderData();
-  return <AreaPage area={area} />;
+  return <AreaPage area={area} heroSrc={imageSrc(heroImg)} bodySrc={imageSrc(bodyImg)} />;
 }

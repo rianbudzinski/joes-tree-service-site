@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import { SERVICE_LINKS, SITE } from "@/lib/site";
 import { Phone } from "lucide-react";
@@ -40,8 +42,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
       </div>
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Name" name="name" required />
-        <Field label="Phone" name="phone" type="tel" required />
-        <Field label="Email" name="email" type="email" className="sm:col-span-2" />
+        <Field label="Phone" name="phone" type="tel" required className="sm:col-span-2" />
         <div className="sm:col-span-2">
           <label className="block text-xs font-semibold uppercase tracking-wider text-forest-deep mb-1.5">
             Service Needed

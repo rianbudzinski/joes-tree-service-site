@@ -3,7 +3,7 @@ export const SITE = {
   shortName: "3 Angels",
   phone: "863-273-5509",
   phoneHref: "tel:18632735509",
-  email: "info@3angelslawnandtreecare.com",
+  hours: "24/7 Sunday – Thursday",
   city: "Avon Park",
   state: "FL",
   region: "Central Florida",
@@ -62,3 +62,12 @@ export const AREA_LINKS: { slug: AreaSlug; name: string }[] = [
   { slug: "bartow", name: "Bartow, FL" },
   { slug: "lakeland", name: "Lakeland, FL" },
 ];
+
+/** Main site pages linked from the footer */
+export const FOOTER_MAIN_LINKS = [
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/service-areas", label: "Service Areas" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/contact", label: "Contact" },
+] as const;

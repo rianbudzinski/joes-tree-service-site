@@ -1,6 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ServicePage } from "@/components/site/ServicePage";
 import { SERVICES } from "@/lib/services-data";
+import { imageSrc } from "@/lib/images";
 import type { ServiceSlug } from "@/lib/site";
 
 export const Route = createFileRoute("/services/$slug")({
@@ -30,5 +31,13 @@ export const Route = createFileRoute("/services/$slug")({
 
 function ServiceRoute() {
   const { service } = Route.useLoaderData();
-  return <ServicePage service={service} />;
+  return (
+    <ServicePage
+      service={{
+        ...service,
+        hero: imageSrc(service.hero),
+        body: imageSrc(service.body),
+      }}
+    />
+  );
 }

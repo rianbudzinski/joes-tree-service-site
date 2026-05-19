@@ -1,5 +1,5 @@
 import { Phone } from "lucide-react";
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { SITE } from "@/lib/site";
 
 export function CtaBand({ heading, subtext }: { heading?: string; subtext?: string }) {
@@ -24,7 +24,7 @@ export function CtaBand({ heading, subtext }: { heading?: string; subtext?: stri
             {SITE.phone}
           </a>
           <Link
-            to="/contact"
+            href="/contact"
             className="inline-flex items-center px-6 py-4 rounded-sm border-2 border-cream/70 text-cream hover:bg-cream hover:text-forest-ink font-semibold uppercase tracking-wider text-sm"
           >
             Get a Quote
