@@ -26,7 +26,7 @@ export function PageHero({
 }: PageHeroProps) {
   return (
     <section
-      className={`relative ${size === "xl" ? "min-h-[88vh]" : "min-h-[60vh]"} flex items-center`}
+      className={`relative overflow-x-clip ${size === "xl" ? "min-h-[88vh]" : "min-h-[60vh]"} flex items-center`}
     >
       <img
         src={imageSrc(image)}

@@ -20,7 +20,7 @@ export function SiteLogo({ variant = "header", className }: SiteLogoProps) {
       className={cn(
         "h-auto w-auto object-contain",
         isHeader
-          ? "max-h-14 w-[min(100%,11rem)] sm:max-h-16 sm:w-[13rem] lg:max-h-[4.75rem] lg:w-[15rem] xl:w-[17rem]"
+          ? "max-h-12 w-[min(100%,9.5rem)] sm:max-h-14 sm:w-[11rem] lg:max-h-[4.75rem] lg:w-[15rem] xl:w-[17rem]"
           : "max-h-32 w-[min(100%,22rem)] sm:max-h-36 sm:w-[28rem] object-left",
         className,
       )}

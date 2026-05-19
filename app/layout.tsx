@@ -14,9 +14,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
         />
-        <div className="min-h-screen flex flex-col">
+        <div className="min-h-screen flex flex-col overflow-x-clip w-full">
           <SiteHeader />
-          <main className="flex-1">{children}</main>
+          <main className="flex-1 min-w-0 overflow-x-clip">{children}</main>
           <SiteFooter />
         </div>
       </body>

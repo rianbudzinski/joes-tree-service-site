@@ -105,9 +105,9 @@ export function HomePage() {
               Read our story <ArrowRight className="size-4" />
             </Link>
           </div>
-          <div className="relative">
-            <img src={staticSrc(aboutImg)} alt="Florida oak-lined ranch driveway" className="rounded-sm shadow-elegant aspect-[4/3] object-cover" loading="lazy" />
-            <div className="hidden md:block absolute -bottom-8 -left-8 w-2/3 aspect-[4/3] overflow-hidden rounded-sm border-4 border-cream shadow-elegant">
+          <div className="relative overflow-hidden md:overflow-visible">
+            <img src={staticSrc(aboutImg)} alt="Florida oak-lined ranch driveway" className="rounded-sm shadow-elegant aspect-[4/3] object-cover w-full" loading="lazy" />
+            <div className="hidden md:block absolute -bottom-8 left-0 md:-left-8 w-2/3 max-w-full aspect-[4/3] overflow-hidden rounded-sm border-4 border-cream shadow-elegant">
               <img src={staticSrc(crewImg)} alt="3 Angels tree service crew" className="size-full object-cover" loading="lazy" />
             </div>
           </div>

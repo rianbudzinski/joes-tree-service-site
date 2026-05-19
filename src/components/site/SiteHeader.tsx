@@ -38,9 +38,16 @@ export function SiteHeader() {
     setOpen(false);
   }, [pathname]);
 
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
   return (
-    <header className="sticky top-0 z-50 bg-forest-ink/95 backdrop-blur border-b border-forest/40">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 w-full overflow-x-clip bg-forest-ink/95 backdrop-blur border-b border-forest/40">
+      <div className="mx-auto max-w-7xl w-full min-w-0 px-4 sm:px-6 lg:px-8">
         <div className="hidden lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-center lg:gap-6 xl:gap-8 py-4 min-h-[5.5rem]">
           <Link href="/" className="shrink-0 self-center" aria-label={`${SITE.name} home`}>
             <SiteLogo variant="header" />
@@ -93,23 +100,25 @@ export function SiteHeader() {
           </a>
         </div>
 
-        <div className="lg:hidden flex items-center justify-between gap-3 py-3 min-h-[4.5rem]">
-          <Link href="/" className="shrink-0 min-w-0" aria-label={`${SITE.name} home`}>
-            <SiteLogo variant="header" />
+        <div className="lg:hidden grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3 min-h-[4.5rem]">
+          <Link href="/" className="min-w-0 max-w-full" aria-label={`${SITE.name} home`}>
+            <SiteLogo variant="header" className="max-w-full" />
           </Link>
           <button
             type="button"
-            className="shrink-0 text-cream p-2"
+            className="shrink-0 inline-flex items-center justify-center size-11 rounded-sm border border-cream/25 bg-forest-deep text-cream hover:bg-forest hover:border-gold/50 transition-colors"
             onClick={() => setOpen(!open)}
-            aria-label="Toggle menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            aria-controls="mobile-nav"
           >
-            {open ? <X className="size-7" /> : <Menu className="size-7" />}
+            {open ? <X className="size-6" aria-hidden /> : <Menu className="size-6" aria-hidden />}
           </button>
         </div>
       </div>
 
       {open && (
-        <div className="lg:hidden bg-forest-deep border-t border-forest">
+        <div id="mobile-nav" className="lg:hidden bg-forest-deep border-t border-forest max-h-[calc(100dvh-4.5rem)] overflow-y-auto">
           <nav className="px-4 py-4 flex flex-col">
             {NAV.map((n) => (
               <Link
