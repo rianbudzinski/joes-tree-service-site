@@ -130,7 +130,7 @@ export function SiteHeader() {
       {open && (
         <div id="mobile-nav" className="lg:hidden bg-forest-deep border-t border-forest max-h-[calc(100dvh-4.5rem)] overflow-y-auto">
           <nav className="px-4 py-4 flex flex-col">
-            {NAV.map((n) => (
+            {NAV.filter((n) => n.href !== "/contact").map((n) => (
               <Link
                 key={n.href}
                 href={n.href}
@@ -183,11 +183,11 @@ export function SiteHeader() {
               )}
             </div>
             <Link
-              href="/gallery"
+              href="/contact"
               onClick={() => setOpen(false)}
               className="py-3 text-cream/90 hover:text-gold border-b border-forest text-sm uppercase tracking-wider"
             >
-              Gallery
+              Contact
             </Link>
             <a
               href={SITE.phoneHref}
