@@ -41,8 +41,8 @@ export function HomePage() {
               <div className="text-gold uppercase text-xs tracking-widest mb-2">What we do</div>
               <h2 className="font-display text-4xl text-forest-deep">Services We Offer</h2>
             </div>
-            <Link href="/contact" className="text-sm uppercase tracking-wider font-semibold text-forest-deep hover:text-gold flex items-center gap-1">
-              Request Estimate <ArrowRight className="size-4" />
+            <Link href="/services" className="text-sm uppercase tracking-wider font-semibold text-forest-deep hover:text-gold flex items-center gap-1">
+              All Services <ArrowRight className="size-4" />
             </Link>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -104,11 +104,29 @@ export function HomePage() {
               Read our story <ArrowRight className="size-4" />
             </Link>
           </div>
-          <div className="relative overflow-hidden md:overflow-visible">
-            <img src={SITE_BODY_IMAGES.homeAboutMain} alt="Tree removal project — front yard after cleanup" className="rounded-sm shadow-elegant aspect-[4/3] object-cover w-full" loading="lazy" />
-            <div className="hidden md:block absolute -bottom-8 left-0 md:-left-8 w-2/3 max-w-full aspect-[4/3] overflow-hidden rounded-sm border-4 border-cream shadow-elegant">
-              <img src={SITE_BODY_IMAGES.homeAboutInset} alt="3 Angels crew climbing and removing a tree" className="size-full object-cover" loading="lazy" />
-            </div>
+          <div className="grid sm:grid-cols-2 gap-4 max-w-xl lg:max-w-none mx-auto w-full">
+            <figure className="relative overflow-hidden rounded-sm shadow-elegant">
+              <span className="absolute top-3 left-3 z-10 bg-forest-ink/90 text-cream text-xs font-semibold uppercase tracking-wider px-3 py-1.5 rounded-sm">
+                Before
+              </span>
+              <img
+                src={SITE_BODY_IMAGES.homeAboutBefore}
+                alt="Backyard before tree removal and landscaping — leaning pine tree"
+                className="w-full aspect-[3/4] object-cover"
+                loading="lazy"
+              />
+            </figure>
+            <figure className="relative overflow-hidden rounded-sm shadow-elegant">
+              <span className="absolute top-3 left-3 z-10 bg-gold text-forest-ink text-xs font-semibold uppercase tracking-wider px-3 py-1.5 rounded-sm">
+                After
+              </span>
+              <img
+                src={SITE_BODY_IMAGES.homeAboutAfter}
+                alt="Same backyard after tree removal and cleanup"
+                className="w-full aspect-[3/4] object-cover"
+                loading="lazy"
+              />
+            </figure>
           </div>
         </div>
       </section>

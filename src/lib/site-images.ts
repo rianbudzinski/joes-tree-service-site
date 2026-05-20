@@ -61,8 +61,8 @@ export const SITE_GALLERY_IMAGES: SiteGalleryImage[] = GALLERY_FILES.map((file, 
 
 /** In-page body photos (not heroes or per-service body slots in services-data) */
 export const SITE_BODY_IMAGES = {
-  homeAboutMain: publicImage("3_angels_tree_tree_removal_front_yard_after_1.jpg"),
-  homeAboutInset: publicImage("3_angels_tree_tree_removal_climbing_tree_2.jpg"),
+  homeAboutBefore: publicImage("3_angels_tree_before_tree_removal_landscaping_tree_removal_2.jpg"),
+  homeAboutAfter: publicImage("3_angels_tree_after_tree_removal_landscaping_2.jpg"),
   aboutCrew: publicImage("3_angels_tree_tree_removal_climbing_tree.jpg"),
   contactPhoto: publicImage("3_angels_tree_tree_removal_climbing_tree_2.jpg"),
 } as const;
