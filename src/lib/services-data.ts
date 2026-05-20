@@ -3,6 +3,7 @@ import landClearingImg from "@/assets/hero-land-clearing.jpg";
 import treeTrimmingImg from "@/assets/hero-tree-trimming.jpg";
 import stormCleanupImg from "@/assets/hero-storm-cleanup.jpg";
 import brushClearingImg from "@/assets/hero-brush-clearing.jpg";
+import forestryMulchingImg from "@/assets/hero-forestry-mulching.jpg";
 import emergencyImg from "@/assets/hero-emergency.jpg";
 import lawnImg from "@/assets/hero-lawn.jpg";
 import crewImg from "@/assets/crew.jpg";
@@ -11,6 +12,7 @@ import gallery2 from "@/assets/gallery-2.jpg";
 import gallery3 from "@/assets/gallery-3.jpg";
 import gallery4 from "@/assets/gallery-4.jpg";
 import type { ImageSource } from "@/lib/images";
+import { SERVICE_BODY_IMAGES } from "@/lib/site-images";
 import type { ServiceSlug } from "./site";
 import type { FaqItem } from "@/components/site/Faq";
 
@@ -93,7 +95,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     slug: "stump-grinding",
     name: "Stump Grinding in Central Florida",
     shortName: "Stump Grinding",
-    hero: treeRemovalImg,
+    hero: forestryMulchingImg,
     body: gallery3,
     tagline: "Grind stumps below grade so you can mow, plant, or build without tripping hazards.",
     metaTitle: "Stump Grinding Avon Park FL | 3 Angels Lawn & Tree Care",
@@ -151,7 +153,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     name: "Land Clearing in Highlands County, FL",
     shortName: "Land Clearing",
     hero: landClearingImg,
-    body: gallery1,
+    body: SERVICE_BODY_IMAGES.landClearing,
     tagline: "From small residential lots to large acreage tracts — we clear it all.",
     metaTitle: "Land Clearing Highlands County FL | 3 Angels Lawn & Tree Care",
     metaDescription:
@@ -204,7 +206,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     name: "Tree Trimming & Pruning in Avon Park, FL",
     shortName: "Tree Trimming",
     hero: treeTrimmingImg,
-    body: crewImg,
+    body: SERVICE_BODY_IMAGES.treeTrimming,
     tagline: "Improve the health, safety, and appearance of your Florida trees.",
     metaTitle: "Tree Trimming Avon Park FL | Pruning Service | 3 Angels",
     metaDescription:
@@ -399,7 +401,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     name: "Lawn Care in Avon Park, FL",
     shortName: "Lawn Care",
     hero: lawnImg,
-    body: crewImg,
+    body: SERVICE_BODY_IMAGES.lawnCare,
     tagline: "Mowing, edging, and cleanup for residential and rural properties.",
     metaTitle: "Lawn Care Avon Park FL | 3 Angels Lawn & Tree Care",
     metaDescription:

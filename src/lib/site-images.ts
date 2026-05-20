@@ -64,6 +64,13 @@ export const SITE_BODY_IMAGES = {
   homeAboutMain: publicImage("3_angels_tree_tree_removal_front_yard_after_1.jpg"),
   homeAboutInset: publicImage("3_angels_tree_tree_removal_climbing_tree_2.jpg"),
   aboutCrew: publicImage("3_angels_tree_tree_removal_climbing_tree.jpg"),
-  contactPhoto: publicImage("3_angels_tree_tree_removal_4.jpg"),
+  contactPhoto: publicImage("3_angels_tree_tree_removal_climbing_tree_2.jpg"),
   servicesOverview: publicImage("3_angels_tree_tree_removal_landscaping_tree_removal.jpg"),
+} as const;
+
+/** Service page in-content photos (heroes stay on @/assets) */
+export const SERVICE_BODY_IMAGES = {
+  landClearing: publicImage("3_angels_tree_tree_removal_landscaping_tree_removal_2.jpg"),
+  treeTrimming: publicImage("3_angels_tree_tree_removal_trimming_after.jpg"),
+  lawnCare: publicImage("3_angels_tree_tree_removal_front_yard_after_1.jpg"),
 } as const;
