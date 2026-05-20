@@ -5,7 +5,6 @@ import { PageHero } from "@/components/site/PageHero";
 import { TrustBar } from "@/components/site/TrustBar";
 import { SERVICES } from "@/lib/services-data";
 import { SERVICE_LINKS, SITE } from "@/lib/site";
-import { SITE_BODY_IMAGES } from "@/lib/site-images";
 import Link from "next/link";
 
 const ICONS: Record<string, typeof Trees> = {
@@ -42,13 +41,6 @@ export function ServicesIndexPage() {
           <p className="text-muted-foreground max-w-2xl mb-10">
             Select a service below to learn what we handle, see FAQs, and request a free estimate.
           </p>
-
-          <img
-            src={SITE_BODY_IMAGES.servicesOverview}
-            alt="Completed tree and landscaping work in Central Florida"
-            className="mb-10 w-full max-w-4xl rounded-sm shadow-elegant aspect-[16/10] object-cover"
-            loading="lazy"
-          />
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICE_LINKS.map(({ slug }) => {

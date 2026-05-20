@@ -65,7 +65,6 @@ export const SITE_BODY_IMAGES = {
   homeAboutInset: publicImage("3_angels_tree_tree_removal_climbing_tree_2.jpg"),
   aboutCrew: publicImage("3_angels_tree_tree_removal_climbing_tree.jpg"),
   contactPhoto: publicImage("3_angels_tree_tree_removal_climbing_tree_2.jpg"),
-  servicesOverview: publicImage("3_angels_tree_tree_removal_landscaping_tree_removal.jpg"),
 } as const;
 
 /** Service page in-content photos (heroes stay on @/assets) */
