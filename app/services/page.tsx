@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata = buildMetadata({
   title: "Tree & Land Services | Central Florida | 3 Angels Lawn & Tree Care",
-  description: `Tree removal, land clearing, trimming, storm cleanup, forestry mulching and more in ${SITE.region}. Licensed & insured. Call ${SITE.phone}.`,
+  description: `Tree removal, land clearing, trimming, storm cleanup, brush cutting and more in ${SITE.region}. Licensed & insured. Call ${SITE.phone}.`,
   canonical: "/services",
   ogTitle: "Tree & Land Services | 3 Angels Lawn & Tree Care",
   ogDescription: "Full-service tree care and land clearing for Avon Park, Sebring, and all of Central Florida.",

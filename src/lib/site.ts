@@ -15,43 +15,39 @@ export const SITE = {
 
 export const PRIMARY_SERVICES = [
   "Tree Removal",
+  "Stump Grinding",
   "Land Clearing",
   "Tree Trimming",
   "Storm Cleanup",
-  "Brush Clearing",
-  "Forestry Mulching",
+  "Brush Cutting",
 ] as const;
 
 export type ServiceSlug =
   | "tree-removal"
+  | "stump-grinding"
   | "land-clearing"
   | "tree-trimming"
   | "storm-cleanup"
-  | "brush-clearing"
-  | "forestry-mulching"
+  | "brush-cutting"
   | "emergency-tree-service"
-  | "lawn-maintenance";
+  | "lawn-care";
 
 export type AreaSlug =
   | "avon-park"
   | "sebring"
   | "lake-placid"
   | "highlands-county"
-  | "frostproof"
-  | "wauchula"
-  | "okeechobee"
-  | "bartow"
-  | "lakeland";
+  | "frostproof";
 
 export const SERVICE_LINKS: { slug: ServiceSlug; name: string }[] = [
   { slug: "tree-removal", name: "Tree Removal" },
+  { slug: "stump-grinding", name: "Stump Grinding" },
   { slug: "land-clearing", name: "Land Clearing" },
   { slug: "tree-trimming", name: "Tree Trimming" },
   { slug: "storm-cleanup", name: "Storm Cleanup" },
-  { slug: "brush-clearing", name: "Brush Clearing" },
-  { slug: "forestry-mulching", name: "Forestry Mulching" },
+  { slug: "brush-cutting", name: "Brush Cutting" },
   { slug: "emergency-tree-service", name: "Emergency Tree Service" },
-  { slug: "lawn-maintenance", name: "Lawn Maintenance" },
+  { slug: "lawn-care", name: "Lawn Care" },
 ];
 
 export const AREA_LINKS: { slug: AreaSlug; name: string }[] = [
@@ -60,10 +56,6 @@ export const AREA_LINKS: { slug: AreaSlug; name: string }[] = [
   { slug: "lake-placid", name: "Lake Placid, FL" },
   { slug: "highlands-county", name: "Highlands County, FL" },
   { slug: "frostproof", name: "Frostproof, FL" },
-  { slug: "wauchula", name: "Wauchula, FL" },
-  { slug: "okeechobee", name: "Okeechobee, FL" },
-  { slug: "bartow", name: "Bartow, FL" },
-  { slug: "lakeland", name: "Lakeland, FL" },
 ];
 
 /** Main site pages linked from the footer */

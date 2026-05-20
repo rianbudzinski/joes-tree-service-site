@@ -9,7 +9,7 @@ export const Route = createFileRoute("/gallery")({
       {
         name: "description",
         content:
-          "Photos of recent tree removal, land clearing, forestry mulching and storm cleanup projects across Avon Park, Sebring and Central Florida.",
+          "Photos of recent tree removal, land clearing, brush cutting and storm cleanup projects across Avon Park, Sebring and Central Florida.",
       },
       { property: "og:title", content: "Project Gallery | 3 Angels Lawn & Tree Care" },
       { property: "og:image", content: treeRemoval },

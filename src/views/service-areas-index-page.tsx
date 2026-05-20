@@ -16,7 +16,7 @@ export function ServiceAreasIndexPage() {
         eyebrow="Where we work"
         image={heroImg}
         title={<>Proudly Serving <span className="text-gold">Central Florida</span></>}
-        subtitle="From our home base in Avon Park, we cover Highlands County, southern Polk County, Okeechobee, Hardee and surrounding communities."
+        subtitle="From our home base in Avon Park, we cover Highlands County, southern Polk County, and surrounding Central Florida communities."
       />
       <TrustBar />
 

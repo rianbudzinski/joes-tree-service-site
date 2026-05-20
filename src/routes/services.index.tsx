@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services/")({
       { title: "Tree & Land Services | Central Florida | 3 Angels Lawn & Tree Care" },
       {
         name: "description",
-        content: `Tree removal, land clearing, trimming, storm cleanup, forestry mulching and more in ${SITE.region}. Licensed & insured. Call ${SITE.phone}.`,
+        content: `Tree removal, land clearing, trimming, storm cleanup, brush cutting and more in ${SITE.region}. Licensed & insured. Call ${SITE.phone}.`,
       },
       { property: "og:title", content: "Tree & Land Services | 3 Angels Lawn & Tree Care" },
       {

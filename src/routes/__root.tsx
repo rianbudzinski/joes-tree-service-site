@@ -65,7 +65,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           },
           areaServed: [
             "Avon Park, FL", "Sebring, FL", "Lake Placid, FL", "Highlands County, FL",
-            "Frostproof, FL", "Wauchula, FL", "Okeechobee, FL", "Bartow, FL", "Lakeland, FL",
+            "Frostproof, FL",
           ],
         }),
       },

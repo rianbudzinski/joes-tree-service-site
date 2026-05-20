@@ -1,8 +1,7 @@
 import { staticSrc } from "@/lib/utils";
-import { ArrowRight, Check, Phone, Trees, Shovel, Scissors, Zap, Sprout, Truck } from "lucide-react";
+import { ArrowRight, Check, Phone, Trees, Shovel, Scissors, Zap, Sprout, CircleDot } from "lucide-react";
 import heroImg from "@/assets/hero-tree-removal.jpg";
-import aboutImg from "@/assets/hero-about.jpg";
-import crewImg from "@/assets/crew.jpg";
+import { SITE_BODY_IMAGES } from "@/lib/site-images";
 import { PageHero } from "@/components/site/PageHero";
 import { TrustBar } from "@/components/site/TrustBar";
 import { SERVICES } from "@/lib/services-data";
@@ -12,15 +11,15 @@ import Link from "next/link";
 
 const ICONS: Record<string, typeof Trees> = {
   "tree-removal": Trees,
+  "stump-grinding": CircleDot,
   "land-clearing": Shovel,
   "tree-trimming": Scissors,
   "storm-cleanup": Zap,
-  "brush-clearing": Sprout,
-  "forestry-mulching": Truck,
+  "brush-cutting": Sprout,
 };
 
 export function HomePage() {
-  const featured = ["tree-removal","land-clearing","tree-trimming","storm-cleanup","brush-clearing","forestry-mulching"] as const;
+  const featured = ["tree-removal","stump-grinding","land-clearing","tree-trimming","storm-cleanup","brush-cutting"] as const;
 
   return (
     <>
@@ -30,7 +29,7 @@ export function HomePage() {
         image={heroImg}
         title={<>Professional Tree Removal & <span className="text-gold">Land Clearing</span> in Central Florida</>}
         subtitle={`Honest work, reliable crews, and clean properties — proudly serving Avon Park, Sebring and all of Highlands County. Call or text ${SITE.phone} for a free estimate today.`}
-        bullets={["Tree Removal", "Land Clearing", "Storm Cleanup", "Forestry Mulching"]}
+        bullets={["Tree Removal", "Land Clearing", "Storm Cleanup", "Brush Cutting"]}
       />
       <TrustBar />
 
@@ -106,9 +105,9 @@ export function HomePage() {
             </Link>
           </div>
           <div className="relative overflow-hidden md:overflow-visible">
-            <img src={staticSrc(aboutImg)} alt="Florida oak-lined ranch driveway" className="rounded-sm shadow-elegant aspect-[4/3] object-cover w-full" loading="lazy" />
+            <img src={SITE_BODY_IMAGES.homeAboutMain} alt="Tree removal project — front yard after cleanup" className="rounded-sm shadow-elegant aspect-[4/3] object-cover w-full" loading="lazy" />
             <div className="hidden md:block absolute -bottom-8 left-0 md:-left-8 w-2/3 max-w-full aspect-[4/3] overflow-hidden rounded-sm border-4 border-cream shadow-elegant">
-              <img src={staticSrc(crewImg)} alt="3 Angels tree service crew" className="size-full object-cover" loading="lazy" />
+              <img src={SITE_BODY_IMAGES.homeAboutInset} alt="3 Angels crew climbing and removing a tree" className="size-full object-cover" loading="lazy" />
             </div>
           </div>
         </div>

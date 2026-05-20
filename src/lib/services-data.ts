@@ -3,7 +3,6 @@ import landClearingImg from "@/assets/hero-land-clearing.jpg";
 import treeTrimmingImg from "@/assets/hero-tree-trimming.jpg";
 import stormCleanupImg from "@/assets/hero-storm-cleanup.jpg";
 import brushClearingImg from "@/assets/hero-brush-clearing.jpg";
-import forestryMulchingImg from "@/assets/hero-forestry-mulching.jpg";
 import emergencyImg from "@/assets/hero-emergency.jpg";
 import lawnImg from "@/assets/hero-lawn.jpg";
 import crewImg from "@/assets/crew.jpg";
@@ -90,6 +89,63 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
       },
     ],
   },
+  "stump-grinding": {
+    slug: "stump-grinding",
+    name: "Stump Grinding in Central Florida",
+    shortName: "Stump Grinding",
+    hero: treeRemovalImg,
+    body: gallery3,
+    tagline: "Grind stumps below grade so you can mow, plant, or build without tripping hazards.",
+    metaTitle: "Stump Grinding Avon Park FL | 3 Angels Lawn & Tree Care",
+    metaDescription:
+      "Professional stump grinding in Avon Park, Sebring, Lake Placid and Central Florida. Residential and commercial. Free estimates. Call 863-273-5509.",
+    intro:
+      "Old stumps are more than an eyesore — they're tripping hazards, mower killers, and magnets for ants and termites in Florida soil. 3 Angels Lawn & Tree Care provides professional stump grinding across Avon Park, Sebring, Lake Placid, and all of Highlands County. Whether you had a tree removed years ago or need a fresh stump ground the same day as a removal, our grinder chews stumps down below grade so you can rake, seed, sod, or build.",
+    bullets: ["Below-grade grinding", "Any stump size", "Same-day with removal", "Free estimates"],
+    sections: [
+      {
+        heading: "Why Grind Stumps Instead of Leaving Them?",
+        body:
+          "In Central Florida, leftover stumps rot slowly in sandy soil and keep sprouting suckers from the root ball. They wreck mower decks, make yard work miserable, and take up space you could use for landscaping, a shed, or a driveway extension. Stump grinding is the fastest way to reclaim that ground — one visit, one machine, and the stump is gone.",
+      },
+      {
+        heading: "Residential & Commercial Stump Grinding",
+        body:
+          "We grind single yard stumps after DIY removals, rows of pines cleared for a fence line, oak stumps in front yards, and commercial stumps on lots being prepped in Avon Park and Sebring. Our equipment fits through most gates when access is tight, and we protect driveways, irrigation, and nearby plants with proper setup.",
+      },
+      {
+        heading: "Stump Grinding With Tree Removal — or Standalone",
+        body:
+          "Many customers bundle stump grinding with our tree removal so the job is finished in one trip. Already have a stump from an old job? We'll grind it standalone — you don't have to hire us for the original removal. We haul excess grindings when needed and leave a clean, level mulch bed you can rake out and grass over.",
+      },
+    ],
+    whatWeDo: [
+      "Single stump grinding",
+      "Multiple stumps on one property",
+      "Stump grinding after tree removal",
+      "Oak, pine, and palm stump grinding",
+      "Stump grinding for fence and shed pads",
+      "Root chase and surface root grinding",
+    ],
+    faqs: [
+      {
+        q: "How much does stump grinding cost in Avon Park?",
+        a: "Most residential stumps in Highlands County run $150–$400 depending on diameter, species, access, and how many stumps you have. Multi-stump and commercial jobs are priced on-site. We always provide a free estimate before work starts.",
+      },
+      {
+        q: "How deep do you grind?",
+        a: "We typically grind 6–12 inches below grade — enough to cover with soil and sod. If you're pouring concrete or need deeper grinding, tell us when you call and we'll plan accordingly.",
+      },
+      {
+        q: "Can you grind a stump near my house or pool?",
+        a: "Yes, with proper setup and technique. We work carefully around foundations, pools, septic lids, and irrigation — flag anything buried on your property before we arrive.",
+      },
+      {
+        q: "Do you remove the wood chips?",
+        a: "Grindings can stay on-site as mulch for filling the hole, or we can haul them off for an additional fee. Most homeowners keep some chips to level the area, then top with soil and sod.",
+      },
+    ],
+  },
   "land-clearing": {
     slug: "land-clearing",
     name: "Land Clearing in Highlands County, FL",
@@ -135,7 +191,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
       },
       {
         q: "Do you haul everything off-site?",
-        a: "Yes. Hauling and disposal are included in most quotes unless we agree up front to leave material on-site (for example, mulched in place via forestry mulching).",
+        a: "Yes. Hauling and disposal are included in most quotes unless we agree up front to leave material on-site.",
       },
       {
         q: "Can you clear land with mature trees I want to keep?",
@@ -245,18 +301,18 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
       },
     ],
   },
-  "brush-clearing": {
-    slug: "brush-clearing",
-    name: "Brush Clearing in Central Florida",
-    shortName: "Brush Clearing",
+  "brush-cutting": {
+    slug: "brush-cutting",
+    name: "Brush Cutting in Central Florida",
+    shortName: "Brush Cutting",
     hero: brushClearingImg,
     body: gallery3,
-    tagline: "Clean up overgrown brush, palmettos, and underbrush across Highlands County.",
-    metaTitle: "Brush Clearing Highlands County FL | 3 Angels Lawn & Tree Care",
+    tagline: "Cut and clear overgrown brush, palmettos, and underbrush across Highlands County.",
+    metaTitle: "Brush Cutting Highlands County FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Brush clearing and overgrowth removal in Avon Park, Sebring, Lake Placid and Central Florida. Free estimates. Call 863-273-5509.",
+      "Brush cutting and overgrowth removal in Avon Park, Sebring, Lake Placid and Central Florida. Free estimates. Call 863-273-5509.",
     intro:
-      "Florida brush gets thick fast. 3 Angels Lawn & Tree Care provides brush clearing services across Avon Park, Sebring, Lake Placid, and all of Highlands County — clearing out palmettos, scrub oak, vines, dead understory, and overgrowth that's taken over your property.",
+      "Florida brush gets thick fast. 3 Angels Lawn & Tree Care provides brush cutting services across Avon Park, Sebring, Lake Placid, and all of Highlands County — cutting out palmettos, scrub oak, vines, dead understory, and overgrowth that's taken over your property.",
     bullets: ["Palmetto removal", "Fence line clearing", "Hauling included", "Pasture reclamation"],
     sections: [
       {
@@ -289,61 +345,8 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
         a: "That's most of what we do. We've cleared lots that haven't been touched in a decade or more across Central Florida.",
       },
       {
-        q: "Do you grind the brush in place or haul it off?",
-        a: "Both — depending on what you want. We can forestry mulch in place for a natural look, or haul everything off-site for a cleaner finish.",
-      },
-    ],
-  },
-  "forestry-mulching": {
-    slug: "forestry-mulching",
-    name: "Forestry Mulching in Central Florida",
-    shortName: "Forestry Mulching",
-    hero: forestryMulchingImg,
-    body: gallery4,
-    tagline: "Clear land fast with no burning, no hauling — just clean ground cover.",
-    metaTitle: "Forestry Mulching Central Florida | 3 Angels Lawn & Tree Care",
-    metaDescription:
-      "Forestry mulching service in Avon Park, Sebring, Highlands County and Central Florida. Clear land without burning or hauling. Call 863-273-5509.",
-    intro:
-      "Forestry mulching is the fastest, cleanest way to clear Florida land. Instead of cutting, piling, burning, and hauling, we grind brush, palmettos, and small trees right into the ground — leaving a natural mulch layer that protects soil and suppresses regrowth. 3 Angels Lawn & Tree Care offers forestry mulching across Avon Park, Sebring, Lake Placid, and all of Central Florida.",
-    bullets: ["No burning", "No hauling fees", "Erosion control", "Single-machine process"],
-    sections: [
-      {
-        heading: "Why Forestry Mulching Works So Well in Florida",
-        body:
-          "Traditional land clearing in Florida means piles, burn permits, and dump fees. Forestry mulching skips all of that. A single mulching head chews through palmettos, brush, vines, and small trees up to 8 inches and leaves a 2-4 inch mulch layer behind. The mulch protects sandy Central Florida soil from erosion, holds moisture, and slows regrowth of unwanted species.",
-      },
-      {
-        heading: "Best Uses for Forestry Mulching",
-        body:
-          "We use forestry mulching to open up trails through wooded acreage, clear underbrush from oak hammocks, reclaim pasture from palmetto, prep hunting land, clean up fire breaks, and clear property lines. It works especially well on rural Highlands County, Polk County, and Okeechobee County tracts where hauling fees would be brutal.",
-      },
-      {
-        heading: "Selective Mulching to Save Mature Trees",
-        body:
-          "Mulching is precise — we can work around mature oaks, pines, and specimen trees, taking out only the brush and small growth underneath. The result is a parklike, walkable property that still has its canopy.",
-      },
-    ],
-    whatWeDo: [
-      "Wooded lot clearing",
-      "Underbrush mulching",
-      "Trail and fire break clearing",
-      "Pasture reclamation",
-      "Hunting land prep",
-      "Selective mulching around mature trees",
-    ],
-    faqs: [
-      {
-        q: "How much does forestry mulching cost in Central Florida?",
-        a: "Pricing varies with density and acreage, but most jobs in Highlands County run $1,800-$3,500 per acre. We quote every job after walking the property.",
-      },
-      {
-        q: "Do I need a burn permit?",
-        a: "No. That's one of the big advantages — there's nothing to burn. Everything stays on-site as mulch.",
-      },
-      {
-        q: "Will the brush grow back?",
-        a: "The mulch layer suppresses regrowth significantly, but Florida is Florida — some species will come back over time. Most customers re-mulch lightly every 2-4 years.",
+        q: "Do you cut and haul everything off-site?",
+        a: "Yes — we cut brush and overgrowth, then haul it off for a clean finish. We'll walk the property with you and quote the job up front.",
       },
     ],
   },
@@ -391,18 +394,18 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
       },
     ],
   },
-  "lawn-maintenance": {
-    slug: "lawn-maintenance",
-    name: "Lawn Maintenance in Avon Park, FL",
-    shortName: "Lawn Maintenance",
+  "lawn-care": {
+    slug: "lawn-care",
+    name: "Lawn Care in Avon Park, FL",
+    shortName: "Lawn Care",
     hero: lawnImg,
     body: crewImg,
     tagline: "Mowing, edging, and cleanup for residential and rural properties.",
-    metaTitle: "Lawn Maintenance Avon Park FL | 3 Angels Lawn & Tree Care",
+    metaTitle: "Lawn Care Avon Park FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Lawn maintenance, mowing and cleanup in Avon Park, Sebring and Central Florida. Call 3 Angels Lawn & Tree Care at 863-273-5509.",
+      "Lawn care, mowing and cleanup in Avon Park, Sebring and Central Florida. Call 3 Angels Lawn & Tree Care at 863-273-5509.",
     intro:
-      "Tree work is our main focus, but we also offer straightforward lawn maintenance for customers in Avon Park, Sebring, and surrounding areas — especially properties with larger lots, acreage, or rural settings where most lawn services don't want to show up.",
+      "Tree work is our main focus, but we also offer straightforward lawn care for customers in Avon Park, Sebring, and surrounding areas — especially properties with larger lots, acreage, or rural settings where most lawn services don't want to show up.",
     bullets: ["Mowing & edging", "Cleanup hauling", "Acreage friendly", "Honest pricing"],
     sections: [
       {

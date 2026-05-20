@@ -93,9 +93,5 @@ export const localBusinessJsonLd = {
     "Lake Placid, FL",
     "Highlands County, FL",
     "Frostproof, FL",
-    "Wauchula, FL",
-    "Okeechobee, FL",
-    "Bartow, FL",
-    "Lakeland, FL",
   ],
 };

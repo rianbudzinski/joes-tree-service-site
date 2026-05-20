@@ -1,7 +1,7 @@
 import { staticSrc } from "@/lib/utils";
 import { MapPin, Phone, Clock } from "lucide-react";
 import heroImg from "@/assets/hero-tree-removal.jpg";
-import crewImg from "@/assets/crew.jpg";
+import { SITE_BODY_IMAGES } from "@/lib/site-images";
 import { PageHero } from "@/components/site/PageHero";
 import { TrustBar } from "@/components/site/TrustBar";
 import { QuoteForm } from "@/components/site/QuoteForm";
@@ -30,8 +30,8 @@ export function ContactPage() {
             </p>
 
             <img
-              src={staticSrc(crewImg)}
-              alt="3 Angels Lawn & Tree Care crew"
+              src={SITE_BODY_IMAGES.contactPhoto}
+              alt="3 Angels Lawn & Tree Care on a tree removal job"
               className="mb-8 max-w-xl w-full rounded-sm shadow-elegant aspect-[16/10] object-cover"
               loading="lazy"
             />
