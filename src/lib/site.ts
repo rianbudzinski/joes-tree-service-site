@@ -6,7 +6,7 @@ export const SITE = {
   shortName: "3 Angels",
   phone: "863-273-5509",
   phoneHref: "tel:18632735509",
-  hours: "24/7 Sunday – Thursday",
+  hours: "24/7",
   city: "Avon Park",
   state: "FL",
   region: "Central Florida",
