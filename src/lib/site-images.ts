@@ -71,5 +71,5 @@ export const SITE_BODY_IMAGES = {
 export const SERVICE_BODY_IMAGES = {
   landClearing: publicImage("3_angels_tree_tree_removal_landscaping_tree_removal_2.jpg"),
   treeTrimming: publicImage("3_angels_tree_tree_removal_trimming_after.jpg"),
-  lawnCare: publicImage("3_angels_tree_tree_removal_front_yard_after_1.jpg"),
+  lawnCare: publicImage("3_angels_tree_tree_removal_bushes.jpg"),
 } as const;
