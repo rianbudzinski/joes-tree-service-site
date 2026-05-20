@@ -6,6 +6,7 @@ import { QuoteForm } from "@/components/site/QuoteForm";
 import { Faq } from "@/components/site/Faq";
 import { AREA_LINKS, SERVICE_LINKS, SITE } from "@/lib/site";
 import type { ServiceData } from "@/lib/services-data";
+import { cn } from "@/lib/utils";
 
 export type ServicePageData = Omit<ServiceData, "hero" | "body"> & { hero: string; body: string };
 
@@ -37,7 +38,12 @@ export function ServicePage({ service }: { service: ServicePageData }) {
             <img
               src={service.body}
               alt={`${service.shortName} project — 3 Angels Lawn & Tree Care`}
-              className="w-full rounded-sm shadow-elegant aspect-[16/10] object-cover"
+              className={cn(
+                "w-full rounded-sm shadow-elegant",
+                service.slug === "storm-cleanup"
+                  ? "h-auto"
+                  : "aspect-[16/10] object-cover object-center",
+              )}
               loading="lazy"
             />
 

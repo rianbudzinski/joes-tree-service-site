@@ -13,6 +13,7 @@ interface PageHeroProps {
   bullets?: string[];
   size?: "lg" | "xl";
   showPhone?: boolean;
+  imagePosition?: string;
 }
 
 export function PageHero({
@@ -23,6 +24,7 @@ export function PageHero({
   bullets,
   size = "lg",
   showPhone = true,
+  imagePosition = "center",
 }: PageHeroProps) {
   return (
     <section
@@ -32,7 +34,9 @@ export function PageHero({
         src={imageSrc(image)}
         alt=""
         className="absolute inset-0 size-full object-cover"
+        style={{ objectPosition: imagePosition }}
         loading="eager"
+        decoding="sync"
       />
       <div className="absolute inset-0 hero-overlay" />
       <div className="absolute inset-0 bg-gradient-to-b from-forest-ink/30 via-transparent to-forest-ink/60" />

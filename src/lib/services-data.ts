@@ -3,7 +3,6 @@ import landClearingImg from "@/assets/hero-land-clearing.jpg";
 import treeTrimmingImg from "@/assets/hero-tree-trimming.jpg";
 import stormCleanupImg from "@/assets/hero-storm-cleanup.jpg";
 import brushClearingImg from "@/assets/hero-brush-clearing.jpg";
-import forestryMulchingImg from "@/assets/hero-forestry-mulching.jpg";
 import emergencyImg from "@/assets/hero-emergency.jpg";
 import lawnImg from "@/assets/hero-lawn.jpg";
 import crewImg from "@/assets/crew.jpg";
@@ -12,7 +11,7 @@ import gallery2 from "@/assets/gallery-2.jpg";
 import gallery3 from "@/assets/gallery-3.jpg";
 import gallery4 from "@/assets/gallery-4.jpg";
 import type { ImageSource } from "@/lib/images";
-import { SERVICE_BODY_IMAGES } from "@/lib/site-images";
+import { SERVICE_BODY_IMAGES, SERVICE_HERO_IMAGES } from "@/lib/site-images";
 import type { ServiceSlug } from "./site";
 import type { FaqItem } from "@/components/site/Faq";
 
@@ -95,8 +94,8 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     slug: "stump-grinding",
     name: "Stump Grinding in Central Florida",
     shortName: "Stump Grinding",
-    hero: forestryMulchingImg,
-    body: gallery3,
+    hero: SERVICE_HERO_IMAGES.stumpGrinding,
+    body: SERVICE_BODY_IMAGES.stumpGrinding,
     tagline: "Grind stumps below grade so you can mow, plant, or build without tripping hazards.",
     metaTitle: "Stump Grinding Avon Park FL | 3 Angels Lawn & Tree Care",
     metaDescription:
@@ -259,7 +258,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     name: "Storm Cleanup & Hurricane Debris Removal",
     shortName: "Storm Cleanup",
     hero: stormCleanupImg,
-    body: emergencyImg,
+    body: SERVICE_BODY_IMAGES.stormCleanup,
     tagline: "Fast, reliable storm response across Avon Park and Central Florida.",
     metaTitle: "Storm Cleanup Sebring FL | Hurricane Debris Removal | 3 Angels",
     metaDescription:
