@@ -70,13 +70,15 @@ export const SITE_BODY_IMAGES = {
 /** Service page heroes from /public/Images */
 export const SERVICE_HERO_IMAGES = {
   stumpGrinding: publicImage("stump_grinding_hero_new.jpg"),
+  brushCutting: publicImage("brush_cutting_hero.png"),
 } as const;
 
 /** Service page in-content photos */
 export const SERVICE_BODY_IMAGES = {
-  landClearing: publicImage("3_angels_tree_tree_removal_landscaping_tree_removal_2.jpg"),
+  landClearing: publicImage("3_angels_tree_tree_removal_after_3.jpg"),
   treeTrimming: publicImage("3_angels_tree_tree_removal_trimming_after.jpg"),
   lawnCare: publicImage("3_angels_tree_tree_removal_bushes.jpg"),
   stumpGrinding: publicImage("3_angels_tree_tree_removal_stumps.jpg"),
-  stormCleanup: publicImage("3_angels_tree_tree_brush.jpg"),
+  stormCleanup: publicImage("3_angels_tree_tree_removal_emergency.jpg"),
+  brushCutting: publicImage("brush_cutting_main_body.jpg"),
 } as const;

@@ -2,7 +2,6 @@ import treeRemovalImg from "@/assets/hero-tree-removal.jpg";
 import landClearingImg from "@/assets/hero-land-clearing.jpg";
 import treeTrimmingImg from "@/assets/hero-tree-trimming.jpg";
 import stormCleanupImg from "@/assets/hero-storm-cleanup.jpg";
-import brushClearingImg from "@/assets/hero-brush-clearing.jpg";
 import emergencyImg from "@/assets/hero-emergency.jpg";
 import lawnImg from "@/assets/hero-lawn.jpg";
 import crewImg from "@/assets/crew.jpg";
@@ -306,8 +305,8 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     slug: "brush-cutting",
     name: "Brush Cutting in Central Florida",
     shortName: "Brush Cutting",
-    hero: brushClearingImg,
-    body: gallery3,
+    hero: SERVICE_HERO_IMAGES.brushCutting,
+    body: SERVICE_BODY_IMAGES.brushCutting,
     tagline: "Cut and clear overgrown brush, palmettos, and underbrush across Highlands County.",
     metaTitle: "Brush Cutting Highlands County FL | 3 Angels Lawn & Tree Care",
     metaDescription:

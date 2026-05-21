@@ -40,7 +40,9 @@ export function ServicePage({ service }: { service: ServicePageData }) {
               alt={`${service.shortName} project — 3 Angels Lawn & Tree Care`}
               className={cn(
                 "w-full rounded-sm shadow-elegant",
-                service.slug === "storm-cleanup"
+                service.slug === "storm-cleanup" ||
+                service.slug === "brush-cutting" ||
+                service.slug === "land-clearing"
                   ? "h-auto"
                   : "aspect-[16/10] object-cover object-center",
               )}
