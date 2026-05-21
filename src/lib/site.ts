@@ -4,8 +4,8 @@ export const SITE_LOGO_PATH = "/Images/three_angels_tree_logo.png";
 export const SITE = {
   name: "3 Angels Lawn & Tree Care",
   shortName: "3 Angels",
-  phone: "863-273-5509",
-  phoneHref: "tel:18632735509",
+  phone: "863-452-7969",
+  phoneHref: "tel:18634527969",
   hours: "Sunday - Thursday",
   city: "Avon Park",
   state: "FL",

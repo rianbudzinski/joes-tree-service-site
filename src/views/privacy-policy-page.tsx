@@ -17,7 +17,7 @@ export function PrivacyPolicyPage() {
           <h2 className="font-display text-2xl text-forest-deep">Cookies and analytics</h2>
           <p>Our site may use basic cookies and analytics to understand site traffic and improve user experience.</p>
           <h2 className="font-display text-2xl text-forest-deep">Contact</h2>
-          <p>Questions about this policy? Call us at 863-273-5509.</p>
+          <p>Questions about this policy? Call us at 863-452-7969.</p>
         </div>
       </section>
     </>

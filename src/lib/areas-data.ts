@@ -30,7 +30,7 @@ export const AREAS: Record<AreaSlug, AreaData> = {
     tagline: "Our home base — and the place we know best.",
     metaTitle: "Tree Service Avon Park FL | Land Clearing | 3 Angels Lawn & Tree",
     metaDescription:
-      "Local tree removal, land clearing and storm cleanup in Avon Park, FL. Family-owned and based right here. Free estimates. Call 863-273-5509.",
+      "Local tree removal, land clearing and storm cleanup in Avon Park, FL. Family-owned and based right here. Free estimates. Call 863-452-7969.",
     intro:
       "3 Angels Lawn & Tree Care is based in Avon Park, Florida — this is our hometown, and we treat every Avon Park property like our own.",
     paragraphs: [
@@ -57,7 +57,7 @@ export const AREAS: Record<AreaSlug, AreaData> = {
     tagline: "Trusted tree service and land clearing across Sebring and Lake Jackson.",
     metaTitle: "Tree Service Sebring FL | Land Clearing & Storm Cleanup | 3 Angels",
     metaDescription:
-      "Professional tree removal, trimming, and land clearing in Sebring, FL. Locally owned. Free estimates. Call 3 Angels at 863-273-5509.",
+      "Professional tree removal, trimming, and land clearing in Sebring, FL. Locally owned. Free estimates. Call 3 Angels at 863-452-7969.",
     intro:
       "Sebring is just up the road from our shop, and we work jobs there nearly every week. From historic Circle homes to lakefront properties on Lake Jackson and Lake Sebring, we handle it all.",
     paragraphs: [
@@ -80,7 +80,7 @@ export const AREAS: Record<AreaSlug, AreaData> = {
     tagline: "The Town of Murals — and a town we work in constantly.",
     metaTitle: "Tree Service Lake Placid FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Tree removal, trimming, land clearing, and storm cleanup in Lake Placid, FL. Free estimates. Call 863-273-5509.",
+      "Tree removal, trimming, land clearing, and storm cleanup in Lake Placid, FL. Free estimates. Call 863-452-7969.",
     intro:
       "Lake Placid sits in the heart of Florida's lakes country, and that means lots of beautiful oaks, palms, and pines — and lots of tree work. 3 Angels Lawn & Tree Care serves Lake Placid homeowners, ranchers, and property managers year-round.",
     paragraphs: [
@@ -91,7 +91,7 @@ export const AREAS: Record<AreaSlug, AreaData> = {
     faqs: [
       {
         q: "How quickly can you get to Lake Placid?",
-        a: "Usually within a day or two for estimates, and faster for emergencies. Call 863-273-5509.",
+        a: "Usually within a day or two for estimates, and faster for emergencies. Call 863-452-7969.",
       },
     ],
   },
@@ -102,7 +102,7 @@ export const AREAS: Record<AreaSlug, AreaData> = {
     tagline: "Full-county tree service and land clearing.",
     metaTitle: "Tree Service Highlands County FL | Land Clearing | 3 Angels",
     metaDescription:
-      "Highlands County's local tree removal, land clearing, and brush cutting crew. Avon Park, Sebring, Lake Placid. Call 863-273-5509.",
+      "Highlands County's local tree removal, land clearing, and brush cutting crew. Avon Park, Sebring, Lake Placid. Call 863-452-7969.",
     intro:
       "Highlands County is home — Avon Park, Sebring, Lake Placid, and every dirt road in between. 3 Angels Lawn & Tree Care covers the entire county for tree removal, trimming, land clearing, brush cutting, and storm cleanup.",
     paragraphs: [
@@ -124,7 +124,7 @@ export const AREAS: Record<AreaSlug, AreaData> = {
     tagline: "Polk County's citrus belt — and a community we proudly serve.",
     metaTitle: "Tree Service Frostproof FL | Land Clearing | 3 Angels",
     metaDescription:
-      "Tree removal, land clearing, and brush cutting in Frostproof, FL. Free estimates. Call 863-273-5509.",
+      "Tree removal, land clearing, and brush cutting in Frostproof, FL. Free estimates. Call 863-452-7969.",
     intro:
       "Frostproof sits right at the edge of our service area in southern Polk County, and we work there regularly. Citrus, ranch land, and beautiful oak hammocks — Frostproof has it all.",
     paragraphs: [

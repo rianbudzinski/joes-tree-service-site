@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact 3 Angels Lawn & Tree Care | Free Estimates | 863-273-5509" },
+      { title: "Contact 3 Angels Lawn & Tree Care | Free Estimates | 863-452-7969" },
       {
         name: "description",
         content: `Request a free estimate for tree removal, land clearing or storm cleanup in Central Florida. Call ${SITE.phone} or submit a quote request online.`,

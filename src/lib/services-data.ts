@@ -41,7 +41,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "Safe, professional removal of hazardous and unwanted trees across Highlands County.",
     metaTitle: "Tree Removal Avon Park FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Licensed and insured tree removal in Avon Park, Sebring, Lake Placid and all of Central Florida. Free estimates, fast response. Call 863-273-5509.",
+      "Licensed and insured tree removal in Avon Park, Sebring, Lake Placid and all of Central Florida. Free estimates, fast response. Call 863-452-7969.",
     intro:
       "3 Angels Lawn & Tree Care provides safe, professional tree removal across Avon Park, Sebring, Lake Placid, and the rest of Highlands County. Whether you have a dead oak threatening your home, a leaning pine after a Florida storm, or a row of overgrown trees you simply want gone, our crew has the equipment and experience to take it down cleanly — and clean up after.",
     bullets: ["Licensed & insured", "Bucket truck & climbers", "Same-week service", "Free written estimates"],
@@ -85,7 +85,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
       },
       {
         q: "How fast can you remove a tree after a storm?",
-        a: "For emergency tree removal in Central Florida we do our best to respond same-day or next-day. Call us directly at 863-273-5509 if a tree is on a structure or blocking access.",
+        a: "For emergency tree removal in Central Florida we do our best to respond same-day or next-day. Call us directly at 863-452-7969 if a tree is on a structure or blocking access.",
       },
     ],
   },
@@ -98,7 +98,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "Grind stumps below grade so you can mow, plant, or build without tripping hazards.",
     metaTitle: "Stump Grinding Avon Park FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Professional stump grinding in Avon Park, Sebring, Lake Placid and Central Florida. Residential and commercial. Free estimates. Call 863-273-5509.",
+      "Professional stump grinding in Avon Park, Sebring, Lake Placid and Central Florida. Residential and commercial. Free estimates. Call 863-452-7969.",
     intro:
       "Old stumps are more than an eyesore — they're tripping hazards, mower killers, and magnets for ants and termites in Florida soil. 3 Angels Lawn & Tree Care provides professional stump grinding across Avon Park, Sebring, Lake Placid, and all of Highlands County. Whether you had a tree removed years ago or need a fresh stump ground the same day as a removal, our grinder chews stumps down below grade so you can rake, seed, sod, or build.",
     bullets: ["Below-grade grinding", "Any stump size", "Same-day with removal", "Free estimates"],
@@ -155,7 +155,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "From small residential lots to large acreage tracts — we clear it all.",
     metaTitle: "Land Clearing Highlands County FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Professional land clearing in Avon Park, Sebring, Lake Placid and Central Florida. Lot clearing, brush removal, site prep. Free estimates. 863-273-5509.",
+      "Professional land clearing in Avon Park, Sebring, Lake Placid and Central Florida. Lot clearing, brush removal, site prep. Free estimates. 863-452-7969.",
     intro:
       "If you've got Florida land you can't walk through, we'll clear it. 3 Angels Lawn & Tree Care handles land clearing across Highlands County, Polk County, and surrounding Central Florida — from quarter-acre residential lots being prepped for a new home to multi-acre pasture and ranch tracts choked with palmetto, scrub oak, and overgrown brush.",
     bullets: ["Small lots to large acreage", "Tractor & skid steer", "Hauling included", "Honest acreage pricing"],
@@ -208,7 +208,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "Improve the health, safety, and appearance of your Florida trees.",
     metaTitle: "Tree Trimming Avon Park FL | Pruning Service | 3 Angels",
     metaDescription:
-      "Expert tree trimming and pruning in Avon Park, Sebring and Central Florida. Crown thinning, deadwood removal, hurricane prep. Call 863-273-5509.",
+      "Expert tree trimming and pruning in Avon Park, Sebring and Central Florida. Crown thinning, deadwood removal, hurricane prep. Call 863-452-7969.",
     intro:
       "Healthy Florida trees need regular trimming. 3 Angels Lawn & Tree Care provides professional tree trimming and pruning across Avon Park, Sebring, Lake Placid, and all of Highlands County — from gentle deadwood removal on heritage oaks to full canopy reduction and hurricane prep.",
     bullets: ["Climbers & bucket truck", "Hurricane prep", "Deadwood removal", "Crown thinning"],
@@ -261,7 +261,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "Fast, reliable storm response across Avon Park and Central Florida.",
     metaTitle: "Storm Cleanup Sebring FL | Hurricane Debris Removal | 3 Angels",
     metaDescription:
-      "Hurricane and storm cleanup in Avon Park, Sebring, Lake Placid, Okeechobee and Central Florida. Fallen tree removal, debris hauling. Call 863-273-5509.",
+      "Hurricane and storm cleanup in Avon Park, Sebring, Lake Placid, Okeechobee and Central Florida. Fallen tree removal, debris hauling. Call 863-452-7969.",
     intro:
       "When a Florida storm rolls through Highlands County, we roll out. 3 Angels Lawn & Tree Care handles emergency storm cleanup, fallen tree removal, and hurricane debris hauling across Avon Park, Sebring, Lake Placid, Okeechobee, and the rest of Central Florida.",
     bullets: ["Emergency response", "Fallen tree removal", "Debris hauling", "Insurance claim friendly"],
@@ -297,7 +297,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
       },
       {
         q: "How fast can you respond after a hurricane?",
-        a: "We prioritize emergencies — trees on homes, blocked driveways, and safety hazards first. Call 863-273-5509 and we'll get out as fast as conditions allow.",
+        a: "We prioritize emergencies — trees on homes, blocked driveways, and safety hazards first. Call 863-452-7969 and we'll get out as fast as conditions allow.",
       },
     ],
   },
@@ -310,7 +310,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "Cut and clear overgrown brush, palmettos, and underbrush across Highlands County.",
     metaTitle: "Brush Cutting Highlands County FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Brush cutting and overgrowth removal in Avon Park, Sebring, Lake Placid and Central Florida. Free estimates. Call 863-273-5509.",
+      "Brush cutting and overgrowth removal in Avon Park, Sebring, Lake Placid and Central Florida. Free estimates. Call 863-452-7969.",
     intro:
       "Florida brush gets thick fast. 3 Angels Lawn & Tree Care provides brush cutting services across Avon Park, Sebring, Lake Placid, and all of Highlands County — cutting out palmettos, scrub oak, vines, dead understory, and overgrowth that's taken over your property.",
     bullets: ["Palmetto removal", "Fence line clearing", "Hauling included", "Pasture reclamation"],
@@ -359,10 +359,10 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "Tree down? Branch on the house? Call us — we answer the phone.",
     metaTitle: "Emergency Tree Service Avon Park FL | 24/7 | 3 Angels",
     metaDescription:
-      "Emergency tree service in Avon Park, Sebring, Highlands County and Central Florida. Fallen trees, storm damage, hazards. Call 863-273-5509 now.",
+      "Emergency tree service in Avon Park, Sebring, Highlands County and Central Florida. Fallen trees, storm damage, hazards. Call 863-452-7969 now.",
     intro:
-      "If a tree is on your house, blocking your driveway, or threatening to fall, call 3 Angels Lawn & Tree Care right now at 863-273-5509. We provide emergency tree service across Avon Park, Sebring, Lake Placid, and all of Highlands County — fast response, proper equipment, and insurance-friendly documentation.",
-    bullets: ["Call 863-273-5509", "Fast response", "Trees on structures", "Insurance documentation"],
+      "If a tree is on your house, blocking your driveway, or threatening to fall, call 3 Angels Lawn & Tree Care right now at 863-452-7969. We provide emergency tree service across Avon Park, Sebring, Lake Placid, and all of Highlands County — fast response, proper equipment, and insurance-friendly documentation.",
+    bullets: ["Call 863-452-7969", "Fast response", "Trees on structures", "Insurance documentation"],
     sections: [
       {
         heading: "When You Need Us Right Now",
@@ -386,7 +386,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     faqs: [
       {
         q: "Are you available after hours?",
-        a: "We do our best to respond to true emergencies (tree on a structure, blocked egress) outside normal hours. Call 863-273-5509 and we'll let you know what we can do.",
+        a: "We do our best to respond to true emergencies (tree on a structure, blocked egress) outside normal hours. Call 863-452-7969 and we'll let you know what we can do.",
       },
       {
         q: "What should I do before you arrive?",
@@ -403,7 +403,7 @@ export const SERVICES: Record<ServiceSlug, ServiceData> = {
     tagline: "Mowing, edging, and cleanup for residential and rural properties.",
     metaTitle: "Lawn Care Avon Park FL | 3 Angels Lawn & Tree Care",
     metaDescription:
-      "Lawn care, mowing and cleanup in Avon Park, Sebring and Central Florida. Call 3 Angels Lawn & Tree Care at 863-273-5509.",
+      "Lawn care, mowing and cleanup in Avon Park, Sebring and Central Florida. Call 3 Angels Lawn & Tree Care at 863-452-7969.",
     intro:
       "Tree work is our main focus, but we also offer straightforward lawn care for customers in Avon Park, Sebring, and surrounding areas — especially properties with larger lots, acreage, or rural settings where most lawn services don't want to show up.",
     bullets: ["Mowing & edging", "Cleanup hauling", "Acreage friendly", "Honest pricing"],

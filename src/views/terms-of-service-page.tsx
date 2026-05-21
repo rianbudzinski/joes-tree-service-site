@@ -19,7 +19,7 @@ export function TermsOfServicePage() {
           <h2 className="font-display text-2xl text-forest-deep">Payment</h2>
           <p>Payment terms are stated on each estimate. Past due balances may be subject to interest or collection costs.</p>
           <h2 className="font-display text-2xl text-forest-deep">Contact</h2>
-          <p>Questions? Call 863-273-5509.</p>
+          <p>Questions? Call 863-452-7969.</p>
         </div>
       </section>
     </>
