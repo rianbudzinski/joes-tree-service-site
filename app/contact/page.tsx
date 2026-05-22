@@ -3,11 +3,11 @@ import { buildMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
 export const metadata = buildMetadata({
-  title: "Contact 3 Angels Lawn & Tree Care | Free Estimates | 863-452-7969",
-  description: `Request a free estimate for tree removal, land clearing or storm cleanup in Central Florida. Call ${SITE.phone} or submit a quote request online.`,
+  title: `Contact ${SITE.name} | Free Estimates | ${SITE.phone}`,
+  description: `Request a free estimate for tree removal or trimming in Plant City, Brandon, and Lakeland. Call ${SITE.phone} or submit a quote request online.`,
   canonical: "/contact",
-  ogTitle: "Contact 3 Angels Lawn & Tree Care",
-  ogDescription: "Free estimates for tree and land clearing work across Central Florida.",
+  ogTitle: `Contact ${SITE.name}`,
+  ogDescription: "Free estimates for tree removal and trimming across Plant City, Brandon, and Lakeland.",
 });
 
 export default function Page() {

@@ -44,7 +44,7 @@ export function ServiceAreasIndexPage() {
                     <MapPin className="size-3.5" /> Service Area
                   </div>
                   <div className="font-display text-2xl text-forest-deep group-hover:text-gold mb-2">{a.name}</div>
-                  <p className="text-sm text-muted-foreground line-clamp-2 mb-4">{area.tagline}</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2 mb-4">{area.intro}</p>
                   <div className="text-sm font-semibold text-forest-deep group-hover:text-gold flex items-center gap-1 uppercase tracking-wider">
                     Learn more <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
                   </div>

@@ -1,9 +1,10 @@
 import { TermsOfServicePage } from "@/views/terms-of-service-page";
 import { buildMetadata } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 
 export const metadata = buildMetadata({
-  title: "Terms of Service | 3 Angels Lawn & Tree Care",
-  description: "Terms of service for 3 Angels Lawn & Tree Care.",
+  title: `Terms of Service | ${SITE.name}`,
+  description: `Terms of service for ${SITE.name}.`,
   canonical: "/terms-of-service",
 });
 

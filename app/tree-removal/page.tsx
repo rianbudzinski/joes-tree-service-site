@@ -3,33 +3,25 @@ import { ServicePage } from "@/components/site/ServicePage";
 import { SERVICES } from "@/lib/services-data";
 import { imageSrc } from "@/lib/images";
 import { buildMetadata } from "@/lib/seo";
-import { SERVICE_LINKS, type ServiceSlug } from "@/lib/site";
 
-export const dynamicParams = true;
+const SLUG = "tree-removal" as const;
+const CANONICAL = "/tree-removal";
 
-type Props = { params: Promise<{ slug: string }> };
-
-export function generateStaticParams() {
-  return SERVICE_LINKS.map((s) => ({ slug: s.slug }));
-}
-
-export async function generateMetadata({ params }: Props) {
-  const { slug } = await params;
-  const service = SERVICES[slug as ServiceSlug];
+export async function generateMetadata() {
+  const service = SERVICES[SLUG];
   if (!service) return {};
   return buildMetadata({
     title: service.metaTitle,
     description: service.metaDescription,
-    canonical: `/services/${service.slug}`,
+    canonical: CANONICAL,
     ogTitle: service.metaTitle,
     ogDescription: service.metaDescription,
     ogImage: service.hero,
   });
 }
 
-export default async function Page({ params }: Props) {
-  const { slug } = await params;
-  const service = SERVICES[slug as ServiceSlug];
+export default function Page() {
+  const service = SERVICES[SLUG];
   if (!service) notFound();
 
   return (

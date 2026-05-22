@@ -4,12 +4,12 @@ import { buildMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
 export const metadata = buildMetadata({
-  title: "Tree Removal & Land Clearing in Central Florida | 3 Angels Lawn & Tree",
-  description: `Professional tree removal, land clearing, tree trimming and storm cleanup in Avon Park, Sebring and Central Florida. Licensed & insured. Call ${SITE.phone}.`,
+  title: "Expert Tree Service in Plant City FL | Tree Removal and Trimming",
+  description: `Reliable, affordable tree service in Plant City, FL — tree removal, trimming, stump grinding and emergency services. Licensed & insured. Call ${SITE.phone}.`,
   canonical: "/",
-  ogTitle: "Tree Removal & Land Clearing in Central Florida | 3 Angels",
+  ogTitle: `Tree Service Plant City FL | ${SITE.name}`,
   ogDescription:
-    "Family-owned tree service serving Avon Park, Sebring, Lake Placid and all of Highlands County.",
+    "Expert tree removal, tree trimming, stump grinding, and emergency tree services throughout Plant City, Brandon, and Lakeland.",
   ogImage: heroImg,
 });
 

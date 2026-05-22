@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { ImageSource } from "@/lib/images";
 import { imageSrc } from "@/lib/images";
-import { SITE, SITE_LOGO_PATH } from "@/lib/site";
+import { SITE, SITE_OG_IMAGE } from "@/lib/site";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "";
 
@@ -29,7 +29,7 @@ function ogImageUrl(image?: ImageSource): string | undefined {
 
 export function buildMetadata(seo: PageSeo): Metadata {
   const canonical = seo.canonical ?? "/";
-  const ogImage = ogImageUrl(SITE_LOGO_PATH);
+  const ogImage = ogImageUrl(seo.ogImage) ?? absoluteUrl(SITE_OG_IMAGE);
 
   return {
     title: seo.title,
@@ -38,41 +38,35 @@ export function buildMetadata(seo: PageSeo): Metadata {
     openGraph: {
       title: seo.ogTitle ?? seo.title,
       description: seo.ogDescription ?? seo.description,
-      ...(ogImage ? { images: [{ url: ogImage }] } : {}),
+      images: [{ url: ogImage }],
     },
     twitter: {
       card: "summary_large_image",
       title: seo.ogTitle ?? seo.title,
       description: seo.ogDescription ?? seo.description,
-      ...(ogImage ? { images: [ogImage] } : {}),
+      images: [ogImage],
     },
   };
 }
 
 export const rootMetadata: Metadata = {
   title: {
-    default: `${SITE.name} | Tree Removal & Land Clearing in Central Florida`,
+    default: `Expert Tree Service in Plant City FL | ${SITE.name}`,
     template: `%s | ${SITE.shortName}`,
   },
-  description: `Family-owned tree removal, land clearing, and storm cleanup in Avon Park, Sebring and Central Florida. Licensed & insured. Call ${SITE.phone}.`,
+  description: `Reliable tree removal, trimming, stump grinding and emergency tree service in Plant City, Brandon and Lakeland. Licensed & insured. Call ${SITE.phone}.`,
   metadataBase: siteUrl ? new URL(siteUrl) : undefined,
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
-    apple: SITE_LOGO_PATH,
   },
   openGraph: {
     siteName: SITE.name,
     type: "website",
-    images: [
-      {
-        url: SITE_LOGO_PATH,
-        alt: SITE.name,
-      },
-    ],
+    images: [{ url: SITE_OG_IMAGE, alt: SITE.name }],
   },
   twitter: {
     card: "summary_large_image",
-    images: [SITE_LOGO_PATH],
+    images: [SITE_OG_IMAGE],
   },
 };
 
@@ -83,15 +77,13 @@ export const localBusinessJsonLd = {
   telephone: SITE.phone,
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Avon Park",
-    addressRegion: "FL",
+    streetAddress: "3008 N Maryland Ave Suite 1",
+    addressLocality: SITE.city,
+    addressRegion: SITE.state,
+    postalCode: "33563",
     addressCountry: "US",
   },
-  areaServed: [
-    "Avon Park, FL",
-    "Sebring, FL",
-    "Lake Placid, FL",
-    "Highlands County, FL",
-    "Frostproof, FL",
-  ],
+  openingHours: "Mo-Su 00:00-24:00",
+  areaServed: ["Plant City, FL", "Brandon, FL", "Lakeland, FL"],
+  url: siteUrl || undefined,
 };

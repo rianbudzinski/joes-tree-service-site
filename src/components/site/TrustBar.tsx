@@ -1,18 +1,18 @@
-import { ShieldCheck, Wrench, Users, Handshake, BadgeCheck } from "lucide-react";
+import { ShieldCheck, Star, Users, BadgeCheck } from "lucide-react";
+import { SITE } from "@/lib/site";
 
 const ITEMS = [
-  { icon: ShieldCheck, label: "Licensed & Insured", sub: "Full liability coverage" },
-  { icon: Wrench, label: "Reliable Equipment", sub: "Pro-grade gear" },
-  { icon: Users, label: "Locally Owned", sub: "Avon Park family" },
-  { icon: Handshake, label: "Honest & Dependable", sub: "Treat you right" },
-  { icon: BadgeCheck, label: "Free Estimates", sub: "No pressure quotes" },
+  { icon: Star, label: "30+ Years Experience", sub: "Trusted local experts" },
+  { icon: ShieldCheck, label: "Licensed & Insured", sub: "Your property protected" },
+  { icon: Users, label: "Locally Owned", sub: `Serving ${SITE.region}` },
+  { icon: BadgeCheck, label: "Free Estimates", sub: "No-obligation quotes" },
 ];
 
 export function TrustBar() {
   return (
     <section className="bg-forest-deep border-y border-forest">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-7">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
           {ITEMS.map((it) => (
             <div key={it.label} className="flex items-center gap-3">
               <div className="size-11 rounded-sm bg-forest-ink border border-gold/30 flex items-center justify-center shrink-0">

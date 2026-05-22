@@ -1,142 +1,121 @@
-import type { AreaSlug } from "./site";
-import type { FaqItem } from "@/components/site/Faq";
+import heroAreas from "@/assets/hero-service-areas.jpg";
+import heroRemoval from "@/assets/hero-tree-removal.jpg";
+import heroTrimming from "@/assets/hero-tree-trimming.jpg";
+import plantCityBodyImg from "@/assets/gallery-2.jpg";
+import brandonBodyImg from "@/assets/hero-lawn.jpg";
+import type { ImageSource } from "@/lib/images";
+import { SITE } from "@/lib/site";
+import { SITE_IMAGES } from "@/lib/site-images";
+import type { AreaSlug } from "@/lib/site";
 
-export interface AreaData {
+export type AreaData = {
   slug: AreaSlug;
   name: string;
-  shortName: string;
+  headline: string;
   metaTitle: string;
   metaDescription: string;
-  tagline: string;
   intro: string;
-  paragraphs: string[];
-  topServices: string[];
-  faqs: FaqItem[];
-}
-
-const baseServices = [
-  "Tree Removal",
-  "Land Clearing",
-  "Tree Trimming",
-  "Storm Cleanup",
-  "Brush Cutting",
-];
+  bullets: string[];
+  sections: { heading: string; body: string }[];
+  faqs: { q: string; a: string }[];
+  neighborhoods: string[];
+  hero: ImageSource;
+  body: ImageSource;
+};
 
 export const AREAS: Record<AreaSlug, AreaData> = {
-  "avon-park": {
-    slug: "avon-park",
-    name: "Avon Park, FL",
-    shortName: "Avon Park",
-    tagline: "Our home base — and the place we know best.",
-    metaTitle: "Tree Service Avon Park FL | Land Clearing | 3 Angels Lawn & Tree",
-    metaDescription:
-      "Local tree removal, land clearing and storm cleanup in Avon Park, FL. Family-owned and based right here. Free estimates. Call 863-452-7969.",
+  "plant-city": {
+    slug: "plant-city",
+    name: "Plant City, FL",
+    headline: "Tree Service in Plant City, FL",
+    metaTitle: "Tree Service Company Plant City | Joe's Tree Service",
+    metaDescription: `Trusted tree service in Plant City — removal, trimming, stump grinding & emergency work. Licensed & insured. Free estimates. Call ${SITE.phone}.`,
     intro:
-      "3 Angels Lawn & Tree Care is based in Avon Park, Florida — this is our hometown, and we treat every Avon Park property like our own.",
-    paragraphs: [
-      "From the historic homes on Lake Verona to the citrus groves and ranch land outside town, Avon Park has some of the most beautiful (and most overgrown) property in Highlands County. We've been clearing lots, removing storm-damaged oaks, trimming heritage trees, and hauling brush from one end of town to the other.",
-      "Because we live here, we can usually be on your Avon Park property within a day or two of your call — and for true emergencies, often the same day. We know the city codes, we know the burn restrictions, and we've worked with most of the local builders and ranchers in the area.",
-      "Whether you're a homeowner near downtown, a snowbird at one of the lake communities, a rancher off County Road 64, or a property manager handling a vacant lot, give us a call. We'll come out, walk the property with you, and give you an honest written quote.",
+      "Looking for dependable tree service in Plant City, FL? Joe's Tree Service provides professional tree removal, trimming, stump grinding, and emergency services for homes and businesses throughout the Plant City area. With over 30 years of experience, we understand Central Florida's storm damage, fast-growing limbs, and root issues.",
+    bullets: ["30+ Years Experience", "Licensed & Insured", "Free Estimates", "Fast Response"],
+    sections: [
+      {
+        heading: "Tree Services We Provide in Plant City",
+        body: "We offer complete tree care in Plant City, including tree removal, trimming and pruning, stump grinding, emergency removal after storms, and land clearing for residential and commercial projects. Our team handles everything from small residential jobs to large, complex removals near power lines.",
+      },
+      {
+        heading: "Affordable Tree Service in Plant City",
+        body: "We provide affordable tree service in Plant City without sacrificing quality or safety. Every job is evaluated individually for fair, transparent pricing.",
+      },
+      {
+        heading: "Storm Preparation & Emergency Service",
+        body: "Plant City sees strong storms and hurricanes. Trees that aren't maintained can become dangerous in high winds. We help by removing weak limbs, reducing canopy weight, and improving structure for better wind resistance. We also respond quickly after storms.",
+      },
+      {
+        heading: "Recent Tree Work in Plant City",
+        body: "We regularly complete jobs across the area — removing storm-damaged oaks, trimming large trees near homes in Walden Lake, clearing hazardous branches near power lines, and emergency removal after hurricanes and summer storms.",
+      },
     ],
-    topServices: baseServices,
     faqs: [
-      {
-        q: "Are you really based in Avon Park?",
-        a: "Yes — 3 Angels is locally owned and based in Avon Park, FL. You'll see our trucks around town all the time.",
-      },
-      {
-        q: "Do you handle small jobs in Avon Park?",
-        a: "Absolutely. A single tree, a fence-line clean-up, an overgrown lot — we treat every job like it matters, because it does.",
-      },
+      { q: "Do you provide tree service throughout Plant City?", a: "Yes, we serve all neighborhoods and surrounding areas." },
+      { q: "Are you licensed and insured?", a: "Yes, we are fully licensed and insured for your protection." },
+      { q: "Do you offer emergency tree service in Plant City?", a: "Yes, we provide fast emergency response for storm damage and hazardous trees." },
     ],
+    neighborhoods: ["Downtown Plant City", "Walden Lake", "Turkey Creek", "Seffner", "Valrico", "Hopewell"],
+    hero: heroAreas,
+    body: plantCityBodyImg,
   },
-  sebring: {
-    slug: "sebring",
-    name: "Sebring, FL",
-    shortName: "Sebring",
-    tagline: "Trusted tree service and land clearing across Sebring and Lake Jackson.",
-    metaTitle: "Tree Service Sebring FL | Land Clearing & Storm Cleanup | 3 Angels",
-    metaDescription:
-      "Professional tree removal, trimming, and land clearing in Sebring, FL. Locally owned. Free estimates. Call 3 Angels at 863-452-7969.",
+  brandon: {
+    slug: "brandon",
+    name: "Brandon, FL",
+    headline: "Tree Service in Brandon",
+    metaTitle: "Tree Service Brandon | Tree Removal Brandon | Joe's Tree Service",
+    metaDescription: `Top-rated tree service and tree removal in Brandon, FL. Licensed & insured. Free estimates. Call ${SITE.phone}.`,
     intro:
-      "Sebring is just up the road from our shop, and we work jobs there nearly every week. From historic Circle homes to lakefront properties on Lake Jackson and Lake Sebring, we handle it all.",
-    paragraphs: [
-      "Sebring's mature oaks and pines are beautiful — and they need real care. We trim heritage oaks, remove storm-damaged trees, and clear overgrown lots throughout the city and surrounding Highlands County. After every named storm, we're in Sebring hauling debris and removing fallen trees for homeowners and HOAs.",
-      "On the rural side, we clear acreage, reclaim pastures, and run brush cutting and land clearing jobs out toward Highlands Hammock and the ranch land south and west of town. If you've got a property you need cleaned up, we've got the equipment and the crew.",
-      "Call 3 Angels Lawn & Tree Care for free, honest estimates anywhere in Sebring.",
-    ],
-    topServices: baseServices,
-    faqs: [
+      "In need of affordable tree service in Brandon, Florida? Joe's Tree Service is a top-rated tree service company with excellent prices and a crew with years of experience in tree trimming and tree removals. Whether you need routine maintenance, emergency storm cleanup, or tree removal, we're equipped and ready to help.",
+    bullets: ["Licensed & Insured", "Free Estimates", "Next-Day Service Available", "30+ Years Experience"],
+    sections: [
       {
-        q: "Do you serve all of Sebring?",
-        a: "Yes — from Sun 'n Lake to the Sebring Parkway, downtown to the south side, plus the ranch land surrounding the city.",
+        heading: "Tree Removal in Brandon",
+        body: "As a leading provider of tree removal services in Brandon, we follow strict safety standards to remove trees efficiently and cost-effectively — from permits to debris disposal. We also offer stump grinding, trimming, pruning, and emergency tree removal with exceptional customer service.",
+      },
+      {
+        heading: "Professional Tree Care You Can Trust",
+        body: "We stay current with industry standards and use professional equipment so every job is completed safely. Safety is our number one priority, and we're fully licensed and insured so you have peace of mind when you work with us.",
       },
     ],
+    faqs: [
+      { q: "Do you serve all of Brandon?", a: "Yes, we regularly provide tree service throughout Brandon and nearby Hillsborough County areas." },
+      { q: "Do you offer free estimates?", a: "Yes — call today for a free estimate on tree removal or trimming." },
+    ],
+    neighborhoods: ["Brandon", "Valrico", "Riverview", "Seffner"],
+    hero: heroRemoval,
+    body: brandonBodyImg,
   },
-  "lake-placid": {
-    slug: "lake-placid",
-    name: "Lake Placid, FL",
-    shortName: "Lake Placid",
-    tagline: "The Town of Murals — and a town we work in constantly.",
-    metaTitle: "Tree Service Lake Placid FL | 3 Angels Lawn & Tree Care",
-    metaDescription:
-      "Tree removal, trimming, land clearing, and storm cleanup in Lake Placid, FL. Free estimates. Call 863-452-7969.",
+  lakeland: {
+    slug: "lakeland",
+    name: "Lakeland, FL",
+    headline: "Tree Service Lakeland",
+    metaTitle: "Tree Service in Lakeland Florida - Tree Removal - Joe's Tree Service",
+    metaDescription: `Top-rated tree service and tree removal in Lakeland, FL. Licensed & insured, 30+ years experience. Free estimates. Call ${SITE.phone}.`,
     intro:
-      "Lake Placid sits in the heart of Florida's lakes country, and that means lots of beautiful oaks, palms, and pines — and lots of tree work. 3 Angels Lawn & Tree Care serves Lake Placid homeowners, ranchers, and property managers year-round.",
-    paragraphs: [
-      "We handle everything from lakefront tree trimming to clearing rural acreage out toward Lake June and Lake Istokpoga. The sandy soil and frequent summer storms mean trees come down regularly, and we're often called for emergency removals after thunderstorm season.",
-      "If you've got an overgrown lot, fence line, or pasture in Lake Placid that needs to be reclaimed, brush cutting and land clearing are two of our most popular services here — fast, clean, and far cheaper than letting the property stay overgrown.",
-    ],
-    topServices: baseServices,
-    faqs: [
+      "In need of tree service in Lakeland, Florida? Joe's Tree Service is a top-rated tree service company in Lakeland and surrounding areas. Our expert crew has extensive knowledge in safe, efficient care for trees of all sizes — trimming, removal, stump grinding, and emergency services.",
+    bullets: ["30+ Years in the Area", "Licensed & Insured", "Residential & Commercial", "Free Estimates"],
+    sections: [
       {
-        q: "How quickly can you get to Lake Placid?",
-        a: "Usually within a day or two for estimates, and faster for emergencies. Call 863-452-7969.",
+        heading: "Tree Removal in Lakeland",
+        body: "Professional tree removal in Lakeland uses proper equipment including cranes and specialized safety gear for trees of any size. Cuttings and debris are disposed of properly. We're familiar with local regulations and can advise when permits may be required before removal.",
+      },
+      {
+        heading: "Complete Tree Care",
+        body: "From routine maintenance and storm damage cleanup to emergency removal, we minimize impact on your landscape while keeping safety our top priority. Contact us today to schedule a consultation.",
       },
     ],
-  },
-  "highlands-county": {
-    slug: "highlands-county",
-    name: "Highlands County, FL",
-    shortName: "Highlands County",
-    tagline: "Full-county tree service and land clearing.",
-    metaTitle: "Tree Service Highlands County FL | Land Clearing | 3 Angels",
-    metaDescription:
-      "Highlands County's local tree removal, land clearing, and brush cutting crew. Avon Park, Sebring, Lake Placid. Call 863-452-7969.",
-    intro:
-      "Highlands County is home — Avon Park, Sebring, Lake Placid, and every dirt road in between. 3 Angels Lawn & Tree Care covers the entire county for tree removal, trimming, land clearing, brush cutting, and storm cleanup.",
-    paragraphs: [
-      "Highlands County has some of the most varied property in Central Florida — citrus groves, cattle ranches, lakefront homes, retirement communities, and miles of rural acreage. We've worked all of it. Our equipment is sized for real Florida property: bucket truck for residential tree work, tractors and skid steers for acreage, and dump trailers to haul brush and debris off-site.",
-      "If you own property anywhere in Highlands County and need tree work or clearing done, we're the local crew to call. Licensed, insured, and honest.",
-    ],
-    topServices: baseServices,
     faqs: [
-      {
-        q: "Do you cover all of Highlands County?",
-        a: "Yes — Avon Park, Sebring, Lake Placid, Lorida, Venus, and everywhere in between.",
-      },
+      { q: "Are you licensed and insured in Lakeland?", a: "Yes, we are fully licensed and insured." },
+      { q: "What services do you offer in Lakeland?", a: "Tree removal, trimming, stump grinding, and emergency tree service." },
     ],
-  },
-  frostproof: {
-    slug: "frostproof",
-    name: "Frostproof, FL",
-    shortName: "Frostproof",
-    tagline: "Polk County's citrus belt — and a community we proudly serve.",
-    metaTitle: "Tree Service Frostproof FL | Land Clearing | 3 Angels",
-    metaDescription:
-      "Tree removal, land clearing, and brush cutting in Frostproof, FL. Free estimates. Call 863-452-7969.",
-    intro:
-      "Frostproof sits right at the edge of our service area in southern Polk County, and we work there regularly. Citrus, ranch land, and beautiful oak hammocks — Frostproof has it all.",
-    paragraphs: [
-      "We handle tree removal, trimming, and brush cutting for homeowners across Frostproof, plus larger acreage clearing for ranchers and grove owners. After hurricanes, we're often hauling debris in the Frostproof area as part of our Central Florida storm response.",
-      "Need land cleared for a new build, an old citrus block reclaimed, or a fence line opened up? Give us a call.",
-    ],
-    topServices: baseServices,
-    faqs: [
-      {
-        q: "Do you serve Polk County?",
-        a: "Yes — Frostproof and surrounding southern Polk County areas.",
-      },
-    ],
+    neighborhoods: ["Downtown Lakeland", "South Lakeland", "North Lakeland", "Polk County"],
+    hero: heroTrimming,
+    body: SITE_IMAGES.heroTrimming,
   },
 };
+
+export function getArea(slug: string): AreaData | undefined {
+  return AREAS[slug as AreaSlug];
+}

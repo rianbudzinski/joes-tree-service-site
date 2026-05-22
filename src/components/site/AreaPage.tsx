@@ -9,15 +9,16 @@ import type { AreaData } from "@/lib/areas-data";
 
 export function AreaPage({ area, heroSrc, bodySrc }: { area: AreaData; heroSrc: string; bodySrc: string }) {
   const others = AREA_LINKS.filter((a) => a.slug !== area.slug);
+  const areaLabel = area.name.replace(", FL", "");
 
   return (
     <>
       <PageHero
         eyebrow="Service Area"
         image={heroSrc}
-        title={<>Tree Service in <span className="text-gold">{area.shortName}</span></>}
-        subtitle={area.tagline}
-        bullets={["Local crew", "Free estimates", "Fast response"]}
+        title={area.headline}
+        subtitle={area.intro.slice(0, 200) + (area.intro.length > 200 ? "…" : "")}
+        bullets={area.bullets}
       />
       <TrustBar />
 
@@ -29,31 +30,50 @@ export function AreaPage({ area, heroSrc, bodySrc }: { area: AreaData; heroSrc: 
                 <MapPin className="size-4" /> {area.name}
               </div>
               <h2 className="font-display text-3xl sm:text-4xl text-forest-deep mb-5">
-                Your local crew for {area.shortName}
+                Your local tree crew in {areaLabel}
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">{area.intro}</p>
             </div>
 
             <img
               src={bodySrc}
-              alt={`Tree and land clearing work in ${area.shortName}, FL`}
+              alt={`Tree service in ${area.name} — ${SITE.name}`}
               className="w-full rounded-sm shadow-elegant aspect-[16/10] object-cover"
               loading="lazy"
             />
 
-            {area.paragraphs.map((p, i) => (
-              <p key={i} className="text-muted-foreground leading-relaxed">{p}</p>
+            {area.sections.map((sec) => (
+              <div key={sec.heading}>
+                <h2 className="font-display text-2xl sm:text-3xl text-forest-deep mb-3">{sec.heading}</h2>
+                <p className="text-muted-foreground leading-relaxed">{sec.body}</p>
+              </div>
             ))}
+
+            {area.neighborhoods.length > 0 && (
+              <div className="bg-cream border border-border rounded-sm p-6 sm:p-8">
+                <h3 className="font-display text-xl text-forest-deep mb-4">Neighborhoods we serve</h3>
+                <ul className="flex flex-wrap gap-2">
+                  {area.neighborhoods.map((n) => (
+                    <li
+                      key={n}
+                      className="px-3 py-1.5 bg-card border border-border text-sm rounded-sm"
+                    >
+                      {n}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             <div className="bg-cream border border-border rounded-sm p-6 sm:p-8">
               <h3 className="font-display text-xl text-forest-deep mb-4">
-                Services we offer in {area.shortName}
+                Services in {areaLabel}
               </h3>
               <div className="grid sm:grid-cols-2 gap-3">
                 {SERVICE_LINKS.map((s) => (
                   <Link
                     key={s.slug}
-                    href={`/services/${s.slug}`}
+                    href={s.path}
                     className="flex items-center gap-2 text-sm group hover:text-forest-deep"
                   >
                     <Check className="size-4 text-gold shrink-0" />
@@ -77,7 +97,7 @@ export function AreaPage({ area, heroSrc, bodySrc }: { area: AreaData; heroSrc: 
                 <Phone className="size-6" /> {SITE.phone}
               </a>
               <p className="text-sm text-cream/70 mt-3">
-                Free estimates in {area.shortName} and across {SITE.region}.
+                Free estimates in {areaLabel} and across {SITE.region}.
               </p>
             </div>
           </aside>
@@ -92,7 +112,7 @@ export function AreaPage({ area, heroSrc, bodySrc }: { area: AreaData; heroSrc: 
             {others.map((a) => (
               <Link
                 key={a.slug}
-                href={`/service-areas/${a.slug}`}
+                href={a.path}
                 className="px-4 py-2 bg-card border border-border hover:border-gold hover:text-forest-deep text-sm rounded-sm transition-colors"
               >
                 {a.name}
@@ -101,7 +121,6 @@ export function AreaPage({ area, heroSrc, bodySrc }: { area: AreaData; heroSrc: 
           </div>
         </div>
       </section>
-
     </>
   );
 }

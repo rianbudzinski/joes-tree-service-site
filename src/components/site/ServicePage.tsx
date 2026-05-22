@@ -6,12 +6,11 @@ import { QuoteForm } from "@/components/site/QuoteForm";
 import { Faq } from "@/components/site/Faq";
 import { AREA_LINKS, SERVICE_LINKS, SITE } from "@/lib/site";
 import type { ServiceData } from "@/lib/services-data";
-import { cn } from "@/lib/utils";
 
 export type ServicePageData = Omit<ServiceData, "hero" | "body"> & { hero: string; body: string };
 
 export function ServicePage({ service }: { service: ServicePageData }) {
-  const others = SERVICE_LINKS.filter((s) => s.slug !== service.slug).slice(0, 5);
+  const others = SERVICE_LINKS.filter((s) => s.slug !== service.slug);
 
   return (
     <>
@@ -37,15 +36,8 @@ export function ServicePage({ service }: { service: ServicePageData }) {
 
             <img
               src={service.body}
-              alt={`${service.shortName} project — 3 Angels Lawn & Tree Care`}
-              className={cn(
-                "w-full rounded-sm shadow-elegant",
-                service.slug === "storm-cleanup" ||
-                service.slug === "brush-cutting" ||
-                service.slug === "land-clearing"
-                  ? "h-auto"
-                  : "aspect-[16/10] object-cover object-center",
-              )}
+              alt={`${service.shortName} — ${SITE.name}`}
+              className="w-full rounded-sm shadow-elegant aspect-[16/10] object-cover object-center"
               loading="lazy"
             />
 
@@ -84,7 +76,7 @@ export function ServicePage({ service }: { service: ServicePageData }) {
                 <Phone className="size-6" /> {SITE.phone}
               </a>
               <p className="text-sm text-cream/70 mt-3">
-                We answer the phone. Real estimates from real people in {SITE.region}.
+                Free estimates throughout {SITE.region}.
               </p>
             </div>
           </aside>
@@ -95,13 +87,13 @@ export function ServicePage({ service }: { service: ServicePageData }) {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-gold uppercase text-xs tracking-widest mb-2">Serving</div>
           <h2 className="font-display text-3xl text-forest-deep mb-6">
-            {service.shortName} across Central Florida
+            {service.shortName} in Plant City, Brandon & Lakeland
           </h2>
           <div className="flex flex-wrap gap-2">
             {AREA_LINKS.map((a) => (
               <Link
                 key={a.slug}
-                href={`/service-areas/${a.slug}`}
+                href={a.path}
                 className="px-4 py-2 bg-card border border-border hover:border-gold hover:text-forest-deep text-sm rounded-sm transition-colors"
               >
                 {a.name}
@@ -111,27 +103,28 @@ export function ServicePage({ service }: { service: ServicePageData }) {
         </div>
       </section>
 
-      <section className="py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-gold uppercase text-xs tracking-widest mb-2">More services</div>
-          <h2 className="font-display text-3xl text-forest-deep mb-8">Other things we do</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            {others.map((o) => (
-              <Link
-                key={o.slug}
-                href={`/services/${o.slug}`}
-                className="group bg-card border border-border hover:border-gold p-5 rounded-sm transition-colors"
-              >
-                <div className="font-display text-forest-deep group-hover:text-gold">{o.name}</div>
-                <div className="text-xs text-muted-foreground mt-1 flex items-center gap-1">
-                  Learn more <ArrowRight className="size-3 transition-transform group-hover:translate-x-1" />
-                </div>
-              </Link>
-            ))}
+      {others.length > 0 && (
+        <section className="py-16">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="text-gold uppercase text-xs tracking-widest mb-2">More services</div>
+            <h2 className="font-display text-3xl text-forest-deep mb-8">Other services</h2>
+            <div className="grid sm:grid-cols-2 gap-4 max-w-xl">
+              {others.map((o) => (
+                <Link
+                  key={o.slug}
+                  href={o.path}
+                  className="group bg-card border border-border hover:border-gold p-5 rounded-sm transition-colors"
+                >
+                  <div className="font-display text-forest-deep group-hover:text-gold">{o.name}</div>
+                  <div className="text-xs text-muted-foreground mt-1 flex items-center gap-1">
+                    Learn more <ArrowRight className="size-3 transition-transform group-hover:translate-x-1" />
+                  </div>
+                </Link>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
-
+        </section>
+      )}
     </>
   );
 }

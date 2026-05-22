@@ -1,69 +1,45 @@
-/** Public path to the full logo (Open Graph / social share image) */
-export const SITE_LOGO_PATH = "/Images/three_angels_tree_logo.png";
+/** Default OG / share image */
+export const SITE_OG_IMAGE = "/Images/Joes-Tree-Service-300x225.jpg";
 
 export const SITE = {
-  name: "3 Angels Lawn & Tree Care",
-  shortName: "3 Angels",
-  phone: "863-452-7969",
-  phoneHref: "tel:18634527969",
-  hours: "Sunday - Thursday",
-  city: "Avon Park",
+  name: "Joe's Tree Service",
+  shortName: "Joe's Tree Service",
+  phone: "813-452-4910",
+  phoneHref: "tel:18134524910",
+  hours: "Open 24 Hours",
+  city: "Plant City",
   state: "FL",
-  region: "Central Florida",
-  tagline: "Honest work. Clean properties. Reliable service.",
+  region: "Plant City, Brandon & Lakeland",
+  tagline: "Affordable, professional tree service you can trust.",
+  address: "3008 N Maryland Ave Suite 1, Plant City, FL 33563",
+  experience: "30+ years",
+  social: {
+    x: "https://x.com/JoesTreeServic4",
+  },
 } as const;
 
-export const PRIMARY_SERVICES = [
-  "Tree Removal",
-  "Stump Grinding",
-  "Land Clearing",
-  "Tree Trimming",
-  "Storm Cleanup",
-  "Brush Cutting",
-] as const;
+export type ServiceSlug = "tree-removal" | "tree-trimming";
 
-export type ServiceSlug =
-  | "tree-removal"
-  | "stump-grinding"
-  | "land-clearing"
-  | "tree-trimming"
-  | "storm-cleanup"
-  | "brush-cutting"
-  | "emergency-tree-service"
-  | "lawn-care";
+export type AreaSlug = "plant-city" | "brandon" | "lakeland";
 
-export type AreaSlug =
-  | "avon-park"
-  | "sebring"
-  | "lake-placid"
-  | "highlands-county"
-  | "frostproof";
-
-export const SERVICE_LINKS: { slug: ServiceSlug; name: string }[] = [
-  { slug: "tree-removal", name: "Tree Removal" },
-  { slug: "stump-grinding", name: "Stump Grinding" },
-  { slug: "land-clearing", name: "Land Clearing" },
-  { slug: "tree-trimming", name: "Tree Trimming" },
-  { slug: "storm-cleanup", name: "Storm Cleanup" },
-  { slug: "brush-cutting", name: "Brush Cutting" },
-  { slug: "emergency-tree-service", name: "Emergency Tree Service" },
-  { slug: "lawn-care", name: "Lawn Care" },
+/** Paths match joestreeservice.net for SEO continuity */
+export const SERVICE_LINKS: { slug: ServiceSlug; name: string; path: string }[] = [
+  { slug: "tree-removal", name: "Tree Removal", path: "/tree-removal" },
+  { slug: "tree-trimming", name: "Tree Trimming", path: "/tree-trimming" },
 ];
 
-export const AREA_LINKS: { slug: AreaSlug; name: string }[] = [
-  { slug: "avon-park", name: "Avon Park, FL" },
-  { slug: "sebring", name: "Sebring, FL" },
-  { slug: "lake-placid", name: "Lake Placid, FL" },
-  { slug: "highlands-county", name: "Highlands County, FL" },
-  { slug: "frostproof", name: "Frostproof, FL" },
+export const AREA_LINKS: { slug: AreaSlug; name: string; path: string }[] = [
+  { slug: "plant-city", name: "Plant City, FL", path: "/tree-service-company-plant-city" },
+  { slug: "brandon", name: "Brandon, FL", path: "/tree-service-tree-removal-brandon" },
+  { slug: "lakeland", name: "Lakeland, FL", path: "/tree-service-tree-removal-lakeland-fl" },
 ];
 
-/** Main site pages linked from the footer */
 export const FOOTER_MAIN_LINKS = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/services", label: "Services" },
-  { href: "/service-areas", label: "Service Areas" },
-  { href: "/gallery", label: "Gallery" },
+  { href: "/tree-removal", label: "Tree Removal" },
+  { href: "/tree-trimming", label: "Tree Trimming" },
+  { href: "/tree-service-company-plant-city", label: "Plant City" },
+  { href: "/tree-service-tree-removal-brandon", label: "Brandon" },
+  { href: "/tree-service-tree-removal-lakeland-fl", label: "Lakeland" },
   { href: "/contact", label: "Contact" },
 ] as const;
