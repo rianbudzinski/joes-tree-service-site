@@ -7,7 +7,7 @@ export function publicImage(file: string): string {
 }
 
 export const SITE_IMAGES = {
-  og: publicImage("Joes-Tree-Service-300x225.jpg"),
+  og: publicImage("tree-trimming-equipment.jpg"),
   heroHome: publicImage("treeservice-300x240.jpg"),
   heroTrimming: publicImage("tree-trimming-equipment.jpg"),
   aboutJoe: publicImage("Joes-Tree-Service-300x225.jpg"),

@@ -1,5 +1,5 @@
 /** Default OG / share image */
-export const SITE_OG_IMAGE = "/Images/Joes-Tree-Service-300x225.jpg";
+export const SITE_OG_IMAGE = "/Images/tree-trimming-equipment.jpg";
 
 export const SITE = {
   name: "Joe's Tree Service",
